@@ -189,6 +189,59 @@ def test_intraday_crash_filter_and_daily_idempotency():
     assert codes == {"005380"}, f"Expected only 005380, got {codes}"
 
 
+
+
+def test_krx_holiday_guard():
+    """11. [v6.5] 한국 증시 휴장일(주말·법정공휴일·연말 휴장일) 사전 차단 검증."""
+    assert kpt.is_krx_holiday("2026-12-25")[0] is True   # 성탄절
+    assert kpt.is_krx_holiday("2026-12-31")[0] is True   # 연말 휴장일
+    assert kpt.is_krx_holiday("2026-11-29")[0] is True   # 일요일
+    assert kpt.is_krx_holiday("2026-11-30")[0] is False  # 평일 정상 거래일
+
+
+def test_fail_closed_blocks_fallback_orders():
+    """12. [v6.5] KIS API 연결/잔고 조회 실패 시 로컬 폴백 매매 전면 차단(Fail-Closed) 검증."""
+    import json, os, pathlib, tempfile
+    with tempfile.TemporaryDirectory() as td:
+        td_p = pathlib.Path(td)
+        feed_p = td_p / "live_feed.json"
+        ledger_p = td_p / "paper_ledger.json"
+        summary_p = td_p / "paper_summary.json"
+        feed_p.write_text(json.dumps({
+            "encrypted": False,
+            "payload": {
+                "market_regime": {"KR": {"regime": "강세장"}},
+                "watchlist": [{"market": "KR", "symbol": "005930.KS", "name": "삼성전자", "price_num": 60000, "sector": "반도체"}],
+                "recommendations": [{"market": "KR", "symbol": "005930.KS", "name": "삼성전자", "status": "buy", "score": 88, "price_num": 60000, "change_pct": 1.0, "trust_label": "우량", "sector": "반도체"}],
+            },
+        }), encoding="utf-8")
+
+        orig_client = kpt.KisPaperClient
+        class FailingClient:
+            def __init__(self, *a, **kw): pass
+            def authenticate(self): raise RuntimeError("KIS API 500 timeout")
+
+        prev_env = {k: os.environ.get(k) for k in ("KIS_PAPER_APP_KEY", "KIS_PAPER_APP_SECRET", "KIS_PAPER_ACCOUNT_NO", "FORCE_RUN_HOLIDAY")}
+        try:
+            kpt.KisPaperClient = FailingClient
+            os.environ["KIS_PAPER_APP_KEY"] = "dummy_key"
+            os.environ["KIS_PAPER_APP_SECRET"] = "dummy_secret"
+            os.environ["KIS_PAPER_ACCOUNT_NO"] = "50012345-01"
+            os.environ["FORCE_RUN_HOLIDAY"] = "1"
+            summary = kpt.run_paper_autotrader(feed_path=feed_p, ledger_path=ledger_p, summary_path=summary_p)
+            ledger = json.loads(ledger_p.read_text(encoding="utf-8"))
+            assert len(ledger["positions"]) == 0, "Fail-Closed must execute 0 orders on API failure"
+            assert len(ledger["trades"]) == 0
+            assert "Fail-Closed" in ledger["mode"]
+        finally:
+            kpt.KisPaperClient = orig_client
+            for k, v in prev_env.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+
 def run_all():
     tests = [
         test_safety_locks,
@@ -201,11 +254,13 @@ def run_all():
         test_sector_diversification_limit,
         test_weekly_circuit_breaker,
         test_intraday_crash_filter_and_daily_idempotency,
+        test_krx_holiday_guard,
+        test_fail_closed_blocks_fallback_orders,
     ]
     for fn in tests:
         fn()
         print(f"[PASS] {fn.__name__}")
-    print(f"ALL {len(tests)}/{len(tests)} KIS PAPER TRADER v6.4 TESTS PASSED")
+    print(f"ALL {len(tests)}/{len(tests)} KIS PAPER TRADER v6.5 TESTS PASSED")
 
 
 if __name__ == "__main__":

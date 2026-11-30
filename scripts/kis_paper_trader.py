@@ -47,6 +47,56 @@ OPENING_NO_BUY_END = (9, 15)
 MAX_SAME_SECTOR = 2             # 동일 섹터 최대 2종목 분산
 WEEKLY_CIRCUIT_BREAKER_PCT = -5.0  # 주간 누적 손실 -5% 도달 시 해당 주 신규 매수 중단
 
+# 2026~2027 한국 증시(KRX) 공식 휴장일 (주말 + 법정공휴일 + 대체공휴일 + 연말 휴장일 12/31)
+KRX_HOLIDAYS = {
+    # 2026년
+    "2026-01-01": "신정",
+    "2026-02-16": "설날 연휴",
+    "2026-02-17": "설날",
+    "2026-02-18": "설날 연휴",
+    "2026-03-02": "삼일절 대체공휴일",
+    "2026-05-01": "근로자의 날",
+    "2026-05-05": "어린이날",
+    "2026-05-25": "부처님오신날 대체공휴일",
+    "2026-06-03": "지방선거일",
+    "2026-08-17": "광복절 대체공휴일",
+    "2026-09-24": "추석 연휴",
+    "2026-09-25": "추석",
+    "2026-10-05": "개천절 대체공휴일",
+    "2026-10-09": "한글날",
+    "2026-12-25": "성탄절",
+    "2026-12-31": "연말 휴장일",
+    # 2027년
+    "2027-01-01": "신정",
+    "2027-02-08": "설날 대체공휴일",
+    "2027-02-09": "설날 대체공휴일",
+    "2027-03-01": "삼일절",
+    "2027-05-05": "어린이날",
+    "2027-05-13": "부처님오신날",
+    "2027-08-16": "광복절 대체공휴일",
+    "2027-09-14": "추석 연휴",
+    "2027-09-15": "추석",
+    "2027-09-16": "추석 연휴",
+    "2027-10-04": "개천절 대체공휴일",
+    "2027-10-11": "한글날 대체공휴일",
+    "2027-12-27": "성탄절 대체공휴일",
+    "2027-12-31": "연말 휴장일",
+}
+
+
+def is_krx_holiday(date_str: str) -> tuple[bool, str]:
+    """한국 증시(KRX) 휴장일(주말·공휴일·연말 휴장일) 여부를 판별합니다."""
+    d_key = str(date_str)[:10]
+    try:
+        d = dt.date.fromisoformat(d_key)
+    except Exception:
+        return False, ""
+    if d.weekday() >= 5:
+        return True, "주말 휴장"
+    if d_key in KRX_HOLIDAYS:
+        return True, KRX_HOLIDAYS[d_key]
+    return False, ""
+
 
 def _is_opening_no_buy_window(now_hhmm: str) -> bool:
     """평일 09:00~09:14 KST 장 초반 호가 공백 구간 여부 판별 (매도는 허용, 신규 매수만 제한)."""
@@ -544,6 +594,11 @@ def run_paper_autotrader(
     now_kst = now_dt.strftime("%Y-%m-%d %H:%M KST")
     today_date = now_dt.strftime("%Y-%m-%d")
 
+    is_hol, hol_reason = is_krx_holiday(today_date)
+    if is_hol and os.environ.get("FORCE_RUN_HOLIDAY", "").strip() != "1":
+        print(f"[v6.5 휴장일 차단] {today_date} ({hol_reason}) -> API 호출 및 주문 없이 정상 종료")
+        return None
+
     if not feed_path.exists():
         print("[WARN] live_feed.json 없음 — 먼저 스캔을 실행하세요.")
         return None
@@ -631,10 +686,11 @@ def run_paper_autotrader(
             ledger, summary = apply_orders_to_local_ledger(ledger, executed, price_map, now_kst)
             print(f"[KIS 모의투자 완료] 체결 {len(executed)}건 · 총자산 {summary['total_equity']:,}원 ({summary['total_return_pct']}%)")
         except Exception as e:
-            print(f"[KIS API 연결 실패 -> 로컬 모의시뮬레이터 폴백] {e}")
-            ledger["mode"] = "로컬 가상 시뮬레이터 (KIS 키 확인 필요)"
-            orders = plan_paper_orders(ledger["cash"], ledger["positions"], candidates, price_map, kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm, sector_map=sector_map, allow_new_buys=not cb_active, blocked_buy_codes=blocked_buy_codes)
-            ledger, summary = apply_orders_to_local_ledger(ledger, orders, price_map, now_kst)
+            # v6.5 Fail-Closed 안전 잠금: KIS 계좌 연동 모드에서 API/잔고 조회 실패 시 로컬 폴백 주문 전면 차단
+            print(f"[v6.5 Fail-Closed 안전 잠금] KIS API 인증/잔고 조회 실패 -> 이중매수·오주문 방지를 위해 이번 회차 주문 전면 중단: {e}")
+            ledger["mode"] = "KIS API 오류 — Fail-Closed 주문 중단"
+            ledger["last_error"] = f"{now_kst}: {e}"
+            ledger, summary = apply_orders_to_local_ledger(ledger, [], price_map, now_kst)
     else:
         ledger["mode"] = "로컬 가상 시뮬레이터 (1,000만 원 · 수익 실현형 스윙)"
         orders = plan_paper_orders(ledger["cash"], ledger["positions"], candidates, price_map, kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm, sector_map=sector_map, allow_new_buys=not cb_active, blocked_buy_codes=blocked_buy_codes)
