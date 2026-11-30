@@ -1,13 +1,13 @@
 {
   "initial_cash": 10000000.0,
-  "cash": 7534730.26,
+  "cash": 3718157.86,
   "positions": {
     "302440": {
       "code": "302440",
       "name": "SK바이오사이언스",
       "qty": 31,
       "avg_price": 39500.0,
-      "cur_price": 40550.0,
+      "cur_price": 40000.0,
       "half_sold": false,
       "peak_ret_pct": 2.78,
       "entry_date": "2026-11-27"
@@ -17,13 +17,53 @@
       "name": "HMM",
       "qty": 56,
       "avg_price": 22150.0,
-      "cur_price": 22350.0,
+      "cur_price": 22650.0,
       "half_sold": false,
-      "peak_ret_pct": 1.13,
+      "peak_ret_pct": 2.26,
       "entry_date": "2026-11-27"
+    },
+    "000270": {
+      "code": "000270",
+      "name": "기아",
+      "qty": 20,
+      "avg_price": 98100.0,
+      "cur_price": 98100.0,
+      "half_sold": false,
+      "entry_date": "2026-11-30",
+      "peak_ret_pct": 0.0
+    },
+    "066570": {
+      "code": "066570",
+      "name": "LG전자",
+      "qty": 12,
+      "avg_price": 154500.0,
+      "cur_price": 154500.0,
+      "half_sold": false,
+      "entry_date": "2026-11-30",
+      "peak_ret_pct": 0.0
     }
   },
   "trades": [
+    {
+      "time": "2026-11-30 16:37 KST",
+      "side": "BUY",
+      "code": "066570",
+      "name": "LG전자",
+      "qty": 12,
+      "price": 154500,
+      "pnl": 0,
+      "reason": "균형 스윙 모드(혼조장) · 매수신호 (82점)"
+    },
+    {
+      "time": "2026-11-30 16:37 KST",
+      "side": "BUY",
+      "code": "000270",
+      "name": "기아",
+      "qty": 20,
+      "price": 98100,
+      "pnl": 0,
+      "reason": "균형 스윙 모드(혼조장) · 매수신호 (82점)"
+    },
     {
       "time": "2026-11-27 09:51 KST",
       "side": "BUY",
@@ -48,9 +88,14 @@
   "wins": 0,
   "losses": 0,
   "mode": "로컬 가상 시뮬레이터 (1,000만 원 · 수익 실현형 스윙)",
-  "updated_kst": "2026-11-28 22:12 KST",
-  "weekly_key": "2026-W48",
-  "weekly_start_equity": 10040280.26,
-  "weekly_return_pct": 0.03,
-  "weekly_circuit_breaker": false
+  "updated_kst": "2026-11-30 16:37 KST",
+  "weekly_key": "2026-W49",
+  "weekly_start_equity": 10043130.26,
+  "weekly_return_pct": 0.0,
+  "weekly_circuit_breaker": false,
+  "bought_today_date": "2026-11-30",
+  "bought_today_codes": [
+    "000270",
+    "066570"
+  ]
 }
