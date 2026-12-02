@@ -878,13 +878,19 @@
       const trHtml = (pt.recent_trades || []).slice(0, 4).map(t =>
         `<div style="font-size:11.5px;color:var(--ink2);padding:3px 0;">[${esc(t.side)}] ${esc(t.name)} ${t.qty}주 @ ${Number(t.price).toLocaleString()}원 · ${esc(t.reason)}</div>`
       ).join("");
+      const bt = appData && appData.backtest_summary;
+      const btHtml = (bt && bt.closed_trades !== undefined)
+        ? `<div style="font-size:11px;padding:5px 8px;border-radius:8px;margin-bottom:8px;background:${bt.live_ready_pass ? "#ECFDF5;color:#065F46" : "#FEF2F2;color:#991B1B"};">1년 백테스트(슬리피지 ${bt.slippage_pct || 0.3}%): <strong>${Number(bt.total_return_pct) >= 0 ? "+" : ""}${Number(bt.total_return_pct).toFixed(1)}%</strong> · PF ${bt.profit_factor} · MDD ${bt.mdd_pct}% · ${bt.closed_trades}건 (${bt.live_ready_pass ? "실전 기준 통과" : "모의 검증 중"})</div>`
+        : "";
       box.innerHTML = `
         <article class="card" style="border:1.5px solid #93C5FD;background:#F8FAFF;">
           <div style="display:flex;justify-content:space-between;align-items:baseline;">
             <strong style="font-size:14.5px;color:#1E3A8A;">🤖 모의 자동매매 성적표</strong>
             <span class="cmp-pct ${pct>=0?"up":"down"}" style="font-size:15px;">${pct>=0?"+":""}${pct.toFixed(2)}%</span>
           </div>
-          <div style="font-size:11.5px;color:var(--mute);margin:3px 0 8px;">${esc(pt.mode || "모의투자")} · 총자산 <strong>${Number(pt.total_equity).toLocaleString()}원</strong>${pt.win_rate !== null && pt.win_rate !== undefined ? ` · 승률 ${pt.win_rate}% (${pt.closed_trades}건)` : ""}</div>
+          <div style="font-size:11px;color:#1E40AF;margin:3px 0 4px;">v6.6 · 손절 -4%(-3.5%) · 익절 +7/+15% · 혼조장 현금 55% · ADX/윗꼬리 필터</div>
+          <div style="font-size:11.5px;color:var(--mute);margin:0 0 8px;">${esc(pt.mode || "모의투자")} · 총자산 <strong>${Number(pt.total_equity).toLocaleString()}원</strong>${pt.win_rate !== null && pt.win_rate !== undefined ? ` · 승률 ${pt.win_rate}% (${pt.closed_trades}건)` : ""}</div>
+          ${btHtml}
           <div style="margin-bottom:6px;">${posHtml}</div>
           ${trHtml ? `<details style="margin-top:6px;"><summary style="font-size:12px;font-weight:700;color:#1D4ED8;cursor:pointer;">최근 자동 체결 내역 보기 ▼</summary><div style="margin-top:5px;">${trHtml}</div></details>` : ""}
         </article>`;

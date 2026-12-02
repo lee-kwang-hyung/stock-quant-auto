@@ -13,7 +13,7 @@ KDF_ITERATIONS = 100_000
 
 
 def _beginner_status(grade: str, score: float) -> tuple[str, str, str]:
-    if grade == "매수 관심" or score >= 65:
+    if grade == "매수 관심" or score >= 70:
         return (
             "buy",
             "분할매수 관심",
@@ -202,11 +202,18 @@ def build_and_save_pwa_feed(
     accuracy: dict | None = None,
 ) -> pathlib.Path:
     payload = build_pwa_payload(all_rows, kr_movers, catalysts, updated_kst=updated_kst, market_regime=market_regime, accuracy=accuracy)
-    # v6.0 모의 자동매매 성적표 자동 포함
-    paper_path = pathlib.Path(__file__).resolve().parent.parent / "data/paper_trading_summary.json"
+    # v6.6 모의 자동매매 성적표 및 1년 백테스트 검증 요약 자동 포함
+    base_dir = pathlib.Path(__file__).resolve().parent.parent
+    paper_path = base_dir / "data/paper_trading_summary.json"
     if paper_path.exists():
         try:
             payload["paper_trading"] = json.loads(paper_path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    bt_path = base_dir / "data/v63_portfolio_backtest.json"
+    if bt_path.exists():
+        try:
+            payload["backtest_summary"] = json.loads(bt_path.read_text(encoding="utf-8"))
         except Exception:
             pass
     mh_raw = os.environ.get("MY_HOLDINGS_JSON", "").strip()

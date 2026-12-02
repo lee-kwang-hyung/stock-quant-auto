@@ -179,13 +179,16 @@ def backtest_v63_portfolio(
             res = score_latest_row(sub, strategy, market="KR")
             chg_pct = ((close_p / prev_c) - 1.0) * 100.0 if prev_c > 0 else 0.0
             meta = meta_map[code]
+            sc_val = float(res.get("score", 50))
+            gr_val = str(res.get("grade", "관찰"))
+            mapped_status = "buy" if (gr_val == "매수 관심" or sc_val >= 70) else ("watch" if (gr_val == "관찰" or sc_val >= 45) else "caution")
             candidates.append({
                 "market": "KR",
                 "symbol": meta["symbol"],
                 "name": meta["name"],
                 "sector": meta.get("sector", ""),
-                "status": res.get("status", "hold"),
-                "score": res.get("score", 50),
+                "status": mapped_status,
+                "score": sc_val,
                 "price_num": close_p,
                 "change_pct": round(chg_pct, 2),
                 "trust_label": "우량",
@@ -339,7 +342,7 @@ def run_backtest(config_path: pathlib.Path, out_dir: pathlib.Path, data_dir: pat
     if v63_summary:
         verdict = "✅ 실전 소액 전환 합격선 통과" if v63_summary["live_ready_pass"] else "⚠️ 합격선 미달 (모의 검증 및 파라미터 점검 필요)"
         lines += [
-            "## 1. v6.3 모의 자동매매 동일 코드 1년 포트폴리오 백테스트 (실전 슬리피지 0.3% 반영)",
+            "## 1. v6.6 모의 자동매매 동일 코드 1년 포트폴리오 백테스트 (실전 슬리피지 0.3% 반영)",
             "",
             f"- **기간:** {v63_summary['start_date']} ~ {v63_summary['end_date']} ({v63_summary['period_days']}영업일)",
             f"- **최종 판정:** {verdict}",

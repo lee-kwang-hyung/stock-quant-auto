@@ -1,5 +1,5 @@
 """
-v6.2 한국투자증권(KIS) 모의투자 전용 자동매매 엔진 (수익 실현형 스윙·로테이션 · 실계좌 주문 원천 차단).
+v6.6 한국투자증권(KIS) 모의투자 전용 자동매매 엔진 (과매매 억제 · 손익비 역전 · 혼조장 현금 55% 방어 · 실계좌 주문 원천 차단).
 - 모의투자 전용 도메인(https://openapivts.koreainvestment.com:29443) 및 모의 TR_ID(VTTC0012U/VTTC0011U/VTTC8434R)만 사용
 - KIS 모의투자 API 키가 아직 없을 때는 로컬 가상 시뮬레이터(1,000만 원 시작 · 수수료 0.015% + 매도세 0.18% 반영)로 즉시 자동 검증
 - 수익 실현 + 원금 방어 핵심 구조:
@@ -29,17 +29,18 @@ TR_SELL_PAPER = "VTTC0011U"     # 2026 신형 모의투자 국내주식 현금 �
 TR_BALANCE_PAPER = "VTTC8434R"  # 모의투자 국내주식 잔고 조회
 
 MAX_POSITIONS = 4
-MAX_WEIGHT_PER_STOCK = 0.25
-STOP_LOSS_PCT = -5.0            # 원금 방어 강화 (-7.0% -> -5.0%)
-BEAR_STOP_LOSS_PCT = -4.5       # 약세장 추가 방어
-TAKE_PROFIT_1_PCT = 5.0         # 1차 절반 익절 (+5.0% 빠른 수익 확정)
-TAKE_PROFIT_2_PCT = 10.0        # 2차 전량 익절 (+10.0%)
-PEAK_TRAIL_ACTIVATE_PCT = 4.0   # 최고 수익 +4.0% 이상 달성 시 수익 잠금 가동
-PEAK_TRAIL_DROP_PCT = 2.5       # 고점 대비 -2.5%p 하락 시 즉시 수익 확정
-TRAILING_FLOOR_PCT = 1.5        # 1차 익절 후 잔여 물량 최소 수익 방어선(+1.5%)
-STAGNANT_HOLD_DAYS = 10         # 10일 이상 횡보 시 자금 회전(교체 매도)
-STAGNANT_LOW_PCT = -2.0
+MAX_WEIGHT_PER_STOCK = 0.22
+STOP_LOSS_PCT = -4.0            # v6.6 타이트 손절 (-5.0% -> -4.0%)
+BEAR_STOP_LOSS_PCT = -3.5       # v6.6 약세장 타이트 손절 (-4.5% -> -3.5%)
+TAKE_PROFIT_1_PCT = 7.0         # v6.6 1차 절반 익절 (+7.0%, 손익비 개선)
+TAKE_PROFIT_2_PCT = 15.0        # v6.6 2차 전량 익절 (+15.0%, 추세 수익 연장)
+PEAK_TRAIL_ACTIVATE_PCT = 6.0   # v6.6 최고 수익 +6.0% 이상 달성 시 수익 잠금 가동
+PEAK_TRAIL_DROP_PCT = 3.0       # v6.6 고점 대비 -3.0%p 하락 시 수익 확정
+TRAILING_FLOOR_PCT = 2.5        # v6.6 1차 익절 후 잔여 물량 최소 수익 방어선(+2.5%)
+STAGNANT_HOLD_DAYS = 15         # v6.6 15일 이상 정체 시 자금 회전(과매매 억제)
+STAGNANT_LOW_PCT = -1.5
 STAGNANT_HIGH_PCT = 1.5
+SIGNAL_EXIT_MIN_SCORE = 38      # v6.6 추세 붕괴(38점 미만) 시에만 선제 이탈
 MAX_INTRADAY_CHASE_PCT = 8.0    # 당일 +8% 이상 급등주 추격매수 금지
 MIN_INTRADAY_CRASH_PCT = -4.0   # 당일 -4% 이하 돌발 악재 급락주 진입 차단
 OPENING_NO_BUY_START = (9, 0)   # 09:00 ~ 09:15 장 초반 호가 공백 구간 신규 매수 회피
@@ -144,32 +145,32 @@ INITIAL_SIM_CASH = 10_000_000
 
 
 def get_dynamic_regime_rules(kr_regime: str) -> dict:
-    """한국 시장 국면에 따라 최대 보유 종목 수, 종목당 비중, 최소 진입 점수, 손절선을 유동적으로 반환."""
+    """v6.6 한국 시장 국면별 최대 종목 수, 종목당 비중, 엄격 진입 점수(차트 필터 실효화), 손절선 반환."""
     regime_str = kr_regime or "혼조세"
     if "약세" in regime_str or "하락" in regime_str:
         return {
             "label": "방어형 정찰 모드(약세장)",
             "max_positions": 2,
-            "max_weight": 0.125,     # 최대 25%만 투자, 현금 75% 보호
-            "buy_min_score": 68,     # buy 신호일 때 최소 점수
-            "strong_min_score": 72,  # 비-buy 우량주 허용 점수
+            "max_weight": 0.10,      # 최대 20% 투자, 현금 80% 보호
+            "buy_min_score": 82,     # 약세장 최상위 추세주만 선별 진입
+            "strong_min_score": 85,
             "stop_loss_pct": BEAR_STOP_LOSS_PCT,
         }
     if "강세" in regime_str or "상승" in regime_str:
         return {
             "label": "적극 수익 모드(상승장)",
             "max_positions": 4,
-            "max_weight": 0.25,      # 최대 100% 활용
-            "buy_min_score": 58,
-            "strong_min_score": 65,
+            "max_weight": 0.22,      # 최대 88% 활용, 현금 12% 버퍼
+            "buy_min_score": 72,     # 윗꼬리(-12)/ADX(-10) 감점 종목 원천 차단
+            "strong_min_score": 75,
             "stop_loss_pct": STOP_LOSS_PCT,
         }
     return {
-        "label": "균형 스윙 모드(혼조장)",
-        "max_positions": 4,
-        "max_weight": 0.20,          # 최대 80% 활용, 현금 20% 유지
-        "buy_min_score": 60,
-        "strong_min_score": 66,
+        "label": "보수 스윙 모드(혼조장)",
+        "max_positions": 3,
+        "max_weight": 0.15,          # 최대 45% 활용, 현금 55% 보호 (MDD 방어)
+        "buy_min_score": 76,
+        "strong_min_score": 78,
         "stop_loss_pct": STOP_LOSS_PCT,
     }
 
@@ -385,7 +386,7 @@ def plan_paper_orders(
             if c_info:
                 c_status = str(c_info.get("status", "")).lower()
                 c_score = int(c_info.get("score", 60))
-                if (c_status == "sell" or "매도" in c_status or c_score < 45) and ret_pct >= -1.5:
+                if (c_status == "sell" or "매도" in c_status or c_score < SIGNAL_EXIT_MIN_SCORE) and ret_pct >= 0.5:
                     orders.append({
                         "side": "SELL", "code": code, "name": pos.get("name", code),
                         "qty": qty, "price": cur,
@@ -431,8 +432,13 @@ def plan_paper_orders(
         if status == "sell" or "매도" in status:
             continue
 
-        # 당일 급등주 추격매수 금지(+8%+) 및 돌발 악재 급락주(-4%-) 진입 차단
-        day_chg = float(cand.get("change_pct") or cand.get("chg_pct") or 0)
+        # 당일 급등주 추격매수 금지(+8%+) 및 돌발 악재 급락주(-4%-) 진입 차단 (live_feed의 ret_1d 키 포함)
+        raw_chg = cand.get("change_pct")
+        if raw_chg is None:
+            raw_chg = cand.get("chg_pct")
+        if raw_chg is None:
+            raw_chg = cand.get("ret_1d", 0)
+        day_chg = float(raw_chg or 0)
         if day_chg >= MAX_INTRADAY_CHASE_PCT or day_chg <= MIN_INTRADAY_CRASH_PCT:
             continue
 
@@ -692,7 +698,7 @@ def run_paper_autotrader(
             ledger["last_error"] = f"{now_kst}: {e}"
             ledger, summary = apply_orders_to_local_ledger(ledger, [], price_map, now_kst)
     else:
-        ledger["mode"] = "로컬 가상 시뮬레이터 (1,000만 원 · 수익 실현형 스윙)"
+        ledger["mode"] = "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)"
         orders = plan_paper_orders(ledger["cash"], ledger["positions"], candidates, price_map, kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm, sector_map=sector_map, allow_new_buys=not cb_active, blocked_buy_codes=blocked_buy_codes)
         ledger, summary = apply_orders_to_local_ledger(ledger, orders, price_map, now_kst)
         print(f"[로컬 모의시뮬 완료] 가상 체결 {len(orders)}건 · 총자산 {summary['total_equity']:,}원 ({summary['total_return_pct']}%)")
