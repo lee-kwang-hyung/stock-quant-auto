@@ -5,14 +5,14 @@
 ## 1. 오늘의 5대 투자 이슈 · 급등 촉매 뉴스 (공시 · 수주 · 실적 · 바이오 · 미장)
 
 ### 대형 수주 · 공급계약 공시
-- [[마감분석] 두산에너빌리티, 단일판매 공급계약 체결 속 4만 8700원 마감 : 기업주식정보 - 재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZZWM5eTd0ZW8yQlh5NGFMMXRCc0t4WDJCSlR6UHZia0F0ZlZldW1PRXhEb3gyMHhRcVJ1SGl0ZDFiSkdiQ1hxVU1QYw?oc=5)
-- [RF머트리얼즈 3만4650원으로 5.07% 하락…증자 이후 수주와 희석 부담 점검 - 잡포스트](https://news.google.com/rss/articles/CBMickFVX3lxTE1udDhEenhGeTdfUGNEdTVKR0dHWTBNQ0lKazRiZzhtTkg2SC1IUTlLRm05QmZzM3NJRTVvN2piZTFvb3NGcVlPLU5OSzJRaktwcS1BZE9UX1BzWlhKOHJhS25xd2VxX0ZqS1FpTEItQ1BZQdIBckFVX3lxTE1udDhEenhGeTdfUGNEdTVKR0dHWTBNQ0lKazRiZzhtTkg2SC1IUTlLRm05QmZzM3NJRTVvN2piZTFvb3NGcVlPLU5OSzJRaktwcS1BZE9UX1BzWlhKOHJhS25xd2VxX0ZqS1FpTEItQ1BZQQ?oc=5)
+- [[마감분석] 두산에너빌리티, 단일판매 공급계약 체결 속 4만 8700원 마감 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GNktjdDl2RzFLTFhOTkZlQ3hFMHF0WUhveUU2eFlFTWhfTVY3NENzeXBMczJVUlFxeE1KZDctNkJGNHR0Sk40c2VuRVg0RlZTUkxR?oc=5)
 - [한화시스템 수주공시 - 단일판매ㆍ공급계약체결 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMXpkX2tFeHdIR01YUGJhY0JoWDZYSGpLZFprOFNlclZVMUJFTTNhSEp4MVprTE9iUnpVejVKRDFNR1d0Wjh3Y0F1cEUxNTVxS1BYRTljUHZqQQ?oc=5)
+- [아스플로 수주공시 - 단일판매ㆍ공급계약체결 297.9억원 (매출액대비 43.86 %) - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XTkEwa2RZWlZHX2R2bHp0TG83dWpsTjdzV2dvTW13Uk1GeXdXdUlBZ3pHOVFOQjhzeEppcFNmR3Y3TXBtc2JFVEpQU21LYjdXM2JjODNIMHZQQQ?oc=5)
 
 ### 실적 서프라이즈 · 어닝
 - [MS, 애저 매출 48% 급증에 '어닝 서프라이즈'…시간외 주가 급등 - 지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLVNqdk9vMnJ1X0p1RmVDcHVNOXBjNkxjTElnZ1ZXRFhtSmZFT2p5ZmdMd0lDakNFZ3lXNzcwaWFvMF9kSk4xZFpJY1A0X0ZJZTdYaHJn?oc=5)
 - [마이크론 '어닝 서프라이즈'…매출 5배 급증, 시간외 주가 10%↑ - 뉴스1](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xR3Q0N1BNbm5PZFJEVzVjNmMyN1VzS1ZmUGl6UFFRaFp3TDBzZlNueTRJUktWWlBiQnBhcFNxcHRWOFlKTDgyYmY1SGJ1OXFIOVpQaG5UMUJRSEFTc1daMnFMdzlDd1k?oc=5)
-- [팔로알토, AI 보안특수에 ‘어닝 서프라이즈’…시간외서주가 7%대 급등[마켓무버] - 서울경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SnBkNTFidE8xeU9UNnhaMWFna2RsU1NGcFBCdVhkbmxsQ2hoclp3WjZUd1h1QXNudmRzYWtWTVVmWWVKZmRZdVljVkVWSFJGNUHSAVNBVV95cUxQenh3c1hSSk1wdVRaaTZnWXVEYXAxM1RodjZLbi1Fek80QTVjM2syUEJHaVhUTDdSeUN2Y0pVbklQWk9XX0ItUGhyd2U4cjJZYk8xdw?oc=5)
+- [옥타, 에이전트 AI 보안 수요 급증에 '어닝 서프라이즈'…시간외 19%↑ - 연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5heEtPSm5lUjBkVVpJcGJReXhacy11NFl2QTUxY0hmVDJtcC1NaXYwYkhTSmRLWExNRkk0QVRnVlJYQzhJMWk5ekFCR19DaUoybkxMQzFhRWtRWW9VbG5VQmR5Mjh5UFNhNDV4VnQtWGnSAXRBVV95cUxPNElLZXc3Zm1YZUl6TWhiMHZYOFdaa3U5MUJkY0ZDa0YzLVRWUklDOHN5Q3VxYm9lUGRBS0gzUmNkaXdjMkQzdG1GSW5ra2FUUHlxMXNVM09NbnF1X1owdmRMMU9jSGRnQUZOekQxNlJjUkZXQw?oc=5)
 
 ### 신약 · 임상 · FDA 바이오
 - [[종목 포커스] 에임드바이오, 'AMB302' 허가 임상 진입으로 주가 상승 반전? - 데일리인베스트](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BbFp0NDg0MjRNRFNlZ2U3c09Va0tZVmliakltNk9vWUxpV1VqUFdDVWFmUW44VFBTYVV5TFMzdWhMb0dZMC1BMk9scWVyVEI4b3FmMGRDZ0E1OUE4OFB3TTM3N2hKaWJHVWJxVWt3Y9IBb0FVX3lxTE9BbFp0NDg0MjRNRFNlZ2U3c09Va0tZVmliakltNk9vWUxpV1VqUFdDVWFmUW44VFBTYVV5TFMzdWhMb0dZMC1BMk9scWVyVEI4b3FmMGRDZ0E1OUE4OFB3TTM3N2hKaWJHVWJxVWt3Yw?oc=5)
@@ -20,9 +20,9 @@
 - [K-바이오, 잇단 악재에 주가 급락…투자심리 냉각·불신 확산 - 데일리팜](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzRU5jNzJ5Ul9pU0ZuRjFpT0ZCeDlxRExsSkE4T2J0S3h5bXpUWXdadHRnQWVmZDI0VnlwMkRqaVpHaTdCckNFc2VtZmRfUVNTa0NwVkRn?oc=5)
 
 ### 정부 정책 · 주도 테마 수혜
-- [엔비디아발 'AI 조정' 잦아드나…코스피·코스닥, 급등 마감(종합) - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUI5eUJaOWYzLTV3UlR6TkVxbXVTZzJuV2N3cXN4VXBjMkVsUTFJRmZZZnY0Q1BmdW5mWS1OY0kzd0IzRHAzeEhoREpzQ2o1SlZDNE9PdHhweFHSAWBBVV95cUxNcFlWOFJMSkpDWWJ5aTV1SFpHYVU4aDlUOTl1VGZFR0VscHdBZVhSb1V3X2hTVjBGLTlFc1RWUmJ2V25Jc0VabWplT3hHNHlKMTJvckVTbGxMZDE4RVlnQWg?oc=5)
-- [스페이스X ‘위성 100만기’에 코스닥 들썩···국내 수혜주는? - 시사저널e](https://news.google.com/rss/articles/CBMickFVX3lxTFA1REZQSEJLY3UyZnV0VE5LRERlcFBjYTZzejlsZmgtVmIwZXd4aUsyTTJLMk1VWks4ekZEaC1xSVdNMlpqWUwtOThvUjdiSUVQaEhuQUttUUY5eXh0eERXV3dXTlU0MEV1eVU5YkpUVWtOZ9IBdkFVX3lxTE53Q3cyN2dIamlhUVR6Ul9hYmZxOXpBTnFWaVphS1pQdS0xRGFSa2dldU5sSkhhUHdRbVRoaG1UNXA2bktDU2NXaEVhdzBuTEo2Wk0xTTc5dnN3VnMtTVpYT3F5eHNqRjIyTTlRY1ZoNHY1YW1oQVE?oc=5)
 - [[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세 - 뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcVJ2OHRfWGRoVmo0WFNkT1o5bFpzQWZmODRzVmJCaTJpWU42ZnlfMHVzRkl1NjgtcEpuUnBJRkdlOE96UEFKajV6a2lTem1VZUp6OW5uTGtsWUxq?oc=5)
+- [[특징주] 엘리스, 데이터센터 테마 매수세 유입에 급등...모듈형 AI PMDC 기술력 부각 - 와이드경제](https://news.google.com/rss/articles/CBMibEFVX3lxTFA2UnRSQzdkLUhsU2lqWm9CTHpPRHdpakE3ZzMzNTI2U2tLMzVSVHFHbDNsQUZTRU1RZVNTd2dIQTZnSGxFNDRXM0p5bmw5azUxaTNrOTBBSTZnTXFoMG1ZWENHczhwTmF4VDNiQg?oc=5)
+- [코스피, 역대급 변동성…'순환매 온기' 코스닥, 6~7%대 급등 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FVkxYcXk5d2FJWmE1OTUxZnFqaDBNbWwwWUtDZEtDWndHaDVfRFNZY0V2NUNQNjh6SFgyR2JyRl9BcHJDNEdsSmszQ2xHWGNtdFVrUEhMNWlmbHfSAWBBVV95cUxQQmpjRENkS1I0YVhHaXRtT0tDSDc5VGhLY1pVMkJmRm14THdxbjBrVmhERmY2b0d6VjBrS1BLYlFsdlhUSHY2eWY3dUJGelZfUXVPOXpEX1NwRFhCVng2ckI?oc=5)
 
 ### 미국 증시 핵심 급등 촉매
 - [Target surges 5.7% after Q3 2026 earnings beat - 24/7 Wall St.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaUpJVW95bkRYZDJzUXVMYUtnV21Ud1pPT3VybldSbHpEN1J3UVA2dGl3UzJpZGx4WDBmTDZWU25PVU96SlJaS2ZoNENUNVZGTHdTSTlScS05a3BLMG5xTUo5SkdyN013STdaX0xLVVpHcm4zRkZlNVFSYzZWOTRoZHdKMXI3RmR5QWE3S2x3?oc=5)
@@ -54,7 +54,7 @@
 | **선도전기** (`007610`) | 4,095원 | **+30.00%** | 144억 | [[마감] 선도전기·대원전선 상한가…전력기기주 '불기둥' - 한스경제](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmbFVscmQ3Z1lLZ09vS1d6RFlzeDBPeHBTdFc1TzRuc19SREZwcWUzRjBvTWgyRU1jMFBkN1lKWmVQb3Z0TjZhSENXX3d3Y0hCQnVES1NBYzk5WHJKeXp6NEhGNDFVOWVPQnRLTtIBb0FVX3lxTE43TkNMOFpHaDFHMmNkQmdUQkgzbThGQUs1U05CWHYyVlppbk9hazlhbkhuaV9nN3cyUEhVSDMxV2kyQlhBOFRvb1hlYzZvZFJROENmM1Uxbl9ydTBRbFg5MTU1ZFVUTHE0dm41Ul8tNA?oc=5) |
 | **카페24** (`042000`) | 18,100원 | **+29.94%** | 211억 | [[마감분석] 카페24, 특별한 공시 없이 21.75% 급등 마감 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YaGoxQy1LS1pyeFhwS2VKTDRUWTJjSzkxTUNyWUJTeUduVHpSczM4MnlVbHV6QkVLbFF0a3VlYmNmZy1NLTJuN0ZhRDRzbXk1bW9n?oc=5) |
 | **모비스** (`250060`) | 3,215원 | **+29.90%** | 88억 | [[속보] 초전도체 관련주 오후장서 ‘껑충’…모비스 상한가, 신성델타테크도 강세 - CBC뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TVUprZmxuQ3dxZVFsSkM3ek9icXllcnBORnlOV1hYVlVkanEwaVQ0U1ZfS1Fqb0dESWZ6eWNOU2dVaWFobEp2ekctYXJSSEx5SGpmOFg2TmNEVVloUzdBOVRxS3JlbEc5?oc=5) |
-| **KBI메탈** (`024840`) | 5,090원 | **+29.85%** | 476억 | [[특징주] 美 전력망 인허가 규제 완화에 전선주 급등…KBI메탈 상한가 - 아주경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUTIwaC1LTFptRUZ5aGJHdlM0YkU2V2xJQUxPYkJZSzdfVFFNc3o4Q1hJQ0VyTWxvelNlOTdHYkVNZkZSQnNzSmhPNHVOamlRZXpKVE1hSzJyUdIBWEFVX3lxTFB2SWpkMklHUFNUWUp5VHFuaGRERVJNWWVvNEpIeWVyVjdEbHFCQThjRjNURTRGczROZ3VYQXQ0RER2cGtWOHdjVE9lQjkwbU41OUV0UUJ2U0M?oc=5) |
+| **KBI메탈** (`024840`) | 5,090원 | **+29.85%** | 476억 | [KBI메탈 주가 상한가…5090원 기록, 전력 인프라 관련 분석도 주목 - CBC뉴스](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udlRhTExRLWJKODRseEEyeElSUEp4aWV5WGVKMFZpR0ppclVOanFwRjNUN1BoSzJUdjc0RFNPOTZtY0dtWUhYcUhYQk85QlBWNDUzbm95NUJBZXFGWm1ZTFJCd3VsYTNS?oc=5) |
 | **대원전선** (`006340`) | 10,820원 | **+27.59%** | 3259억 | [[마감] 선도전기·대원전선 상한가…전력기기주 '불기둥' - 한스경제](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmbFVscmQ3Z1lLZ09vS1d6RFlzeDBPeHBTdFc1TzRuc19SREZwcWUzRjBvTWgyRU1jMFBkN1lKWmVQb3Z0TjZhSENXX3d3Y0hCQnVES1NBYzk5WHJKeXp6NEhGNDFVOWVPQnRLTtIBb0FVX3lxTE43TkNMOFpHaDFHMmNkQmdUQkgzbThGQUs1U05CWHYyVlppbk9hazlhbkhuaV9nN3cyUEhVSDMxV2kyQlhBOFRvb1hlYzZvZFJROENmM1Uxbl9ydTBRbFg5MTU1ZFVUTHE0dm41Ul8tNA?oc=5) |
 | **비츠로테크** (`042370`) | 9,880원 | **+23.81%** | 811억 | [[마감분석] 비츠로테크 26%대 급등하며 1만 원선 돌파 마감 - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFaEphUjFZdEVrZ0NoQkpJM3czOUphMGNLNnRrTTdhNFIxSGtkSmFnRVZwYTRRNGpJMVFOMnZkcG1sN1g0cEJwamNMSndPcFNjNGNn?oc=5) |
 
@@ -107,28 +107,28 @@
 
 | 순위 | 종목 | 점수(등급) | 종가(일간) | 진입 참고 구간 | 손절 기준가 | 1차 목표가 | 2차 목표가 | 핵심 근거 |
 | :---: | :--- | :---: | ---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Costco** (`COST`) | **87점** (매수 관심) | $1,089.82 (+1.2%) | $1,073.47 ~ $1,095.27 | $1,051.68 (-3.5%) | $1,158.48 (+6.3%) | $1,204.25 (+10.5%) | 중기 상승 정배열 |
-| 2 | **SCHD 배당 ETF** (`SCHD`) | **87점** (매수 관심) | $35.68 (+1.0%) | $35.15 ~ $35.86 | $34.44 (-3.5%) | $37.93 (+6.3%) | $39.43 (+10.5%) | 중기 상승 정배열 |
-| 3 | **Visa** (`V`) | **86점** (매수 관심) | $432.08 (+1.7%) | $425.60 ~ $434.24 | $416.96 (-3.5%) | $459.30 (+6.3%) | $477.45 (+10.5%) | 중기 상승 정배열 / MACD 상승 가속 |
-| 4 | **Palantir** (`PLTR`) | **84점** (매수 관심) | $183.68 (+1.7%) | $180.92 ~ $184.60 | $169.71 (-7.6%) | $208.83 (+13.7%) | $225.60 (+22.8%) | 20일선 상회 / MACD 상승 가속 |
-| 5 | **Eli Lilly** (`LLY`) | **81점** (매수 관심) | $1,410.68 (+2.5%) | $1,389.51 ~ $1,417.73 | $1,353.15 (-4.1%) | $1,514.22 (+7.3%) | $1,583.24 (+12.2%) | 중기 상승 정배열 |
-| 6 | **Amazon** (`AMZN`) | **78점** (매수 관심) | $262.48 (+0.0%) | $258.54 ~ $263.79 | $247.04 (-5.9%) | $290.28 (+10.6%) | $308.81 (+17.7%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 8) |
-| 7 | **S&P 500 ETF** (`SPY`) | **78점** (매수 관심) | $740.28 (+0.2%) | $729.18 ~ $743.99 | $714.37 (-3.5%) | $786.92 (+6.3%) | $818.01 (+10.5%) | 20일선 상회 / MACD 상승 가속 |
-| 8 | **Nasdaq 100 ETF** (`QQQ`) | **78점** (매수 관심) | $668.04 (-0.3%) | $658.02 ~ $671.38 | $636.22 (-4.8%) | $725.32 (+8.6%) | $763.50 (+14.3%) | 20일선 상회 / MACD 상승 가속 |
-| 9 | **TSMC** (`TSM`) | **78점** (매수 관심) | $373.08 (-1.4%) | $367.48 ~ $374.95 | $343.23 (-8.0%) | $426.80 (+14.4%) | $462.62 (+24.0%) | 20일선 상회 / MACD 상승 가속 |
-| 10 | **Micron** (`MU`) | **78점** (매수 관심) | $736.65 (+0.7%) | $725.60 ~ $740.33 | $677.72 (-8.0%) | $842.73 (+14.4%) | $913.45 (+24.0%) | 20일선 상회 / MACD 상승 가속 |
-| 11 | **Tesla** (`TSLA`) | **76점** (매수 관심) | $423.31 (-0.3%) | $416.96 ~ $425.43 | $394.28 (-6.9%) | $475.57 (+12.3%) | $510.41 (+20.6%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 11) |
-| 12 | **Meta** (`META`) | **72점** (매수 관심) | $646.48 (-0.2%) | $636.78 ~ $649.71 | $610.46 (-5.6%) | $711.30 (+10.0%) | $754.52 (+16.7%) | 20일선 상회 / MACD 상승 가속 / 윗꼬리 매물 저항(51%) |
-| 13 | **Broadcom** (`AVGO`) | **68점** (관찰) | $342.19 (+0.1%) | $337.06 ~ $343.90 | $314.81 (-8.0%) | $391.47 (+14.4%) | $424.32 (+24.0%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 16) |
-| 14 | **Alphabet** (`GOOGL`) | **62점** (관찰) | $293.54 (-2.1%) | $289.14 ~ $295.01 | $274.74 (-6.4%) | $327.39 (+11.5%) | $349.95 (+19.2%) | 20일선 상회 / MACD 상승 가속 / 윗꼬리 매물 저항(70%) / 횡보장 약추세(ADX 19) |
-| 15 | **Apple** (`AAPL`) | **58점** (관찰) | $351.33 (+0.0%) | $346.06 ~ $353.09 | $339.04 (-3.5%) | $373.47 (+6.3%) | $388.23 (+10.5%) | 중기 상승 정배열 / 횡보장 약추세(ADX 12) |
-| 16 | **NVIDIA** (`NVDA`) | **55점** (관찰) | $151.98 (-3.0%) | $149.70 ~ $152.74 | $139.82 (-8.0%) | $173.87 (+14.4%) | $188.46 (+24.0%) | 하락 역배열 주의 / MACD 상승 가속 |
-| 17 | **Salesforce** (`CRM`) | **55점** (관찰) | $192.97 (-0.8%) | $190.08 ~ $193.93 | $180.83 (-6.3%) | $214.82 (+11.3%) | $229.39 (+18.9%) | 하락 역배열 주의 / MACD 상승 가속 |
-| 18 | **Berkshire Hathaway** (`BRK-B`) | **50점** (관찰) | $573.70 (-0.0%) | $565.09 ~ $576.56 | $553.62 (-3.5%) | $609.84 (+6.3%) | $633.93 (+10.5%) | 중립 흐름 |
-| 19 | **Microsoft** (`MSFT`) | **48점** (관찰) | $474.81 (-0.1%) | $467.69 ~ $477.18 | $458.19 (-3.5%) | $504.72 (+6.3%) | $524.67 (+10.5%) | 하락 역배열 주의 |
-| 20 | **AMD** (`AMD`) | **48점** (관찰) | $461.40 (-0.5%) | $454.48 ~ $463.71 | $424.49 (-8.0%) | $527.84 (+14.4%) | $572.14 (+24.0%) | 하락 역배열 주의 |
-| 21 | **JPMorgan Chase** (`JPM`) | **48점** (관찰) | $326.16 (+0.6%) | $321.27 ~ $327.79 | $314.75 (-3.5%) | $346.71 (+6.3%) | $360.41 (+10.5%) | 하락 역배열 주의 |
-| 22 | **Qualcomm** (`QCOM`) | **44점** (주의) | $168.21 (-1.4%) | $165.69 ~ $169.05 | $154.75 (-8.0%) | $192.43 (+14.4%) | $208.58 (+24.0%) | 20일선 상회 / 윗꼬리 매물 저항(53%) / 횡보장 약추세(ADX 10) |
-| 23 | **Netflix** (`NFLX`) | **43점** (주의) | $60.24 (-1.3%) | $59.33 ~ $60.54 | $57.34 (-4.8%) | $65.45 (+8.7%) | $68.93 (+14.4%) | 하락 역배열 주의 / MACD 상승 가속 / 윗꼬리 매물 저항(65%) |
-| 24 | **Oracle** (`ORCL`) | **38점** (주의) | $106.98 (-2.1%) | $105.38 ~ $107.51 | $98.42 (-8.0%) | $122.39 (+14.4%) | $132.66 (+24.0%) | 하락 역배열 주의 / 횡보장 약추세(ADX 19) |
+| 1 | **Costco** (`COST`) | **87점** (매수 관심) | $1,090.23 (+1.2%) | $1,073.88 ~ $1,095.68 | $1,052.07 (-3.5%) | $1,158.91 (+6.3%) | $1,204.70 (+10.5%) | 중기 상승 정배열 |
+| 2 | **SCHD 배당 ETF** (`SCHD`) | **87점** (매수 관심) | $35.64 (+0.9%) | $35.11 ~ $35.82 | $34.39 (-3.5%) | $37.89 (+6.3%) | $39.38 (+10.5%) | 중기 상승 정배열 |
+| 3 | **Visa** (`V`) | **86점** (매수 관심) | $433.03 (+1.9%) | $426.53 ~ $435.20 | $417.87 (-3.5%) | $460.31 (+6.3%) | $478.50 (+10.5%) | 중기 상승 정배열 / MACD 상승 가속 |
+| 4 | **Palantir** (`PLTR`) | **84점** (매수 관심) | $182.38 (+1.0%) | $179.64 ~ $183.29 | $168.39 (-7.7%) | $207.55 (+13.8%) | $224.33 (+23.0%) | 20일선 상회 / MACD 상승 가속 |
+| 5 | **Eli Lilly** (`LLY`) | **81점** (매수 관심) | $1,411.35 (+2.5%) | $1,390.18 ~ $1,418.41 | $1,353.83 (-4.1%) | $1,514.89 (+7.3%) | $1,583.92 (+12.2%) | 중기 상승 정배열 |
+| 6 | **Amazon** (`AMZN`) | **78점** (매수 관심) | $261.39 (-0.4%) | $257.47 ~ $262.70 | $245.89 (-5.9%) | $289.29 (+10.7%) | $307.89 (+17.8%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 8) |
+| 7 | **S&P 500 ETF** (`SPY`) | **78점** (매수 관심) | $740.07 (+0.1%) | $728.97 ~ $743.77 | $714.17 (-3.5%) | $786.69 (+6.3%) | $817.78 (+10.5%) | 20일선 상회 / MACD 상승 가속 |
+| 8 | **Nasdaq 100 ETF** (`QQQ`) | **78점** (매수 관심) | $668.28 (-0.3%) | $658.26 ~ $671.62 | $636.46 (-4.8%) | $725.56 (+8.6%) | $763.74 (+14.3%) | 20일선 상회 / MACD 상승 가속 |
+| 9 | **TSMC** (`TSM`) | **78점** (매수 관심) | $373.67 (-1.2%) | $368.06 ~ $375.53 | $343.77 (-8.0%) | $427.47 (+14.4%) | $463.34 (+24.0%) | 20일선 상회 / MACD 상승 가속 |
+| 10 | **Tesla** (`TSLA`) | **76점** (매수 관심) | $426.85 (+0.6%) | $420.45 ~ $428.98 | $397.55 (-6.9%) | $479.59 (+12.4%) | $514.76 (+20.6%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 11) |
+| 11 | **Meta** (`META`) | **72점** (매수 관심) | $642.11 (-0.9%) | $632.48 ~ $645.32 | $606.10 (-5.6%) | $706.93 (+10.1%) | $750.15 (+16.8%) | 20일선 상회 / MACD 상승 가속 / 윗꼬리 매물 저항(76%) |
+| 12 | **Broadcom** (`AVGO`) | **68점** (관찰) | $342.99 (+0.3%) | $337.85 ~ $344.70 | $315.55 (-8.0%) | $392.38 (+14.4%) | $425.31 (+24.0%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 16) |
+| 13 | **Micron** (`MU`) | **66점** (관찰) | $729.13 (-0.3%) | $718.20 ~ $732.78 | $670.80 (-8.0%) | $834.13 (+14.4%) | $904.12 (+24.0%) | 20일선 상회 / MACD 상승 가속 / 윗꼬리 매물 저항(65%) |
+| 14 | **Berkshire Hathaway** (`BRK-B`) | **63점** (관찰) | $576.57 (+0.5%) | $567.92 ~ $579.45 | $556.39 (-3.5%) | $612.89 (+6.3%) | $637.11 (+10.5%) | 중립 흐름 |
+| 15 | **Alphabet** (`GOOGL`) | **62점** (관찰) | $292.57 (-2.5%) | $288.18 ~ $294.03 | $273.77 (-6.4%) | $326.42 (+11.6%) | $348.98 (+19.3%) | 20일선 상회 / MACD 상승 가속 / 윗꼬리 매물 저항(81%) / 횡보장 약추세(ADX 19) |
+| 16 | **Apple** (`AAPL`) | **58점** (관찰) | $351.90 (+0.2%) | $346.62 ~ $353.66 | $339.58 (-3.5%) | $374.07 (+6.3%) | $388.85 (+10.5%) | 중기 상승 정배열 / 횡보장 약추세(ADX 12) |
+| 17 | **Qualcomm** (`QCOM`) | **56점** (관찰) | $168.38 (-1.3%) | $165.85 ~ $169.22 | $154.91 (-8.0%) | $192.63 (+14.4%) | $208.79 (+24.0%) | 20일선 상회 / 횡보장 약추세(ADX 10) |
+| 18 | **NVIDIA** (`NVDA`) | **55점** (관찰) | $152.76 (-2.5%) | $150.46 ~ $153.52 | $140.53 (-8.0%) | $174.75 (+14.4%) | $189.42 (+24.0%) | 하락 역배열 주의 / MACD 상승 가속 |
+| 19 | **Microsoft** (`MSFT`) | **48점** (관찰) | $475.60 (+0.0%) | $468.47 ~ $477.98 | $458.95 (-3.5%) | $505.56 (+6.3%) | $525.54 (+10.5%) | 하락 역배열 주의 |
+| 20 | **AMD** (`AMD`) | **48점** (관찰) | $464.67 (+0.2%) | $457.70 ~ $466.99 | $427.50 (-8.0%) | $531.58 (+14.4%) | $576.19 (+24.0%) | 하락 역배열 주의 |
+| 21 | **JPMorgan Chase** (`JPM`) | **48점** (관찰) | $325.97 (+0.6%) | $321.08 ~ $327.60 | $314.56 (-3.5%) | $346.50 (+6.3%) | $360.19 (+10.5%) | 하락 역배열 주의 |
+| 22 | **Salesforce** (`CRM`) | **43점** (주의) | $192.57 (-1.0%) | $189.68 ~ $193.53 | $180.31 (-6.4%) | $214.64 (+11.5%) | $229.35 (+19.1%) | 하락 역배열 주의 / MACD 상승 가속 / 윗꼬리 매물 저항(72%) |
+| 23 | **Oracle** (`ORCL`) | **38점** (주의) | $108.06 (-1.1%) | $106.44 ~ $108.60 | $99.42 (-8.0%) | $123.62 (+14.4%) | $133.99 (+24.0%) | 하락 역배열 주의 / 횡보장 약추세(ADX 19) |
+| 24 | **Netflix** (`NFLX`) | **31점** (주의) | $60.08 (-1.5%) | $59.18 ~ $60.38 | $57.18 (-4.8%) | $65.30 (+8.7%) | $68.78 (+14.5%) | 하락 역배열 주의 / 윗꼬리 매물 저항(74%) |
 
