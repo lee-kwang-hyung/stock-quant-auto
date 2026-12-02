@@ -1,10 +1,10 @@
 {
-  "mode": "로컬 가상 시뮬레이터 (1,000만 원 · 수익 실현형 스윙)",
-  "updated_kst": "2026-12-02 10:36 KST",
+  "mode": "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)",
+  "updated_kst": "2026-12-03 06:07 KST",
   "initial_cash": 10000000,
   "cash": 3718158,
-  "total_equity": 10071108,
-  "total_return_pct": 0.71,
+  "total_equity": 9988108,
+  "total_return_pct": -0.12,
   "closed_trades": 0,
   "win_rate": null,
   "open_positions": [
@@ -13,32 +13,32 @@
       "name": "SK바이오사이언스",
       "qty": 31,
       "avg_price": 39500,
-      "cur_price": 39850,
-      "ret_pct": 0.89
+      "cur_price": 39250,
+      "ret_pct": -0.63
     },
     {
       "code": "011200",
       "name": "HMM",
       "qty": 56,
       "avg_price": 22150,
-      "cur_price": 22950,
-      "ret_pct": 3.61
+      "cur_price": 23150,
+      "ret_pct": 4.51
     },
     {
       "code": "000270",
       "name": "기아",
       "qty": 20,
       "avg_price": 98100,
-      "cur_price": 98800,
-      "ret_pct": 0.71
+      "cur_price": 97900,
+      "ret_pct": -0.2
     },
     {
       "code": "066570",
       "name": "LG전자",
       "qty": 12,
       "avg_price": 154500,
-      "cur_price": 154700,
-      "ret_pct": 0.13
+      "cur_price": 149900,
+      "ret_pct": -2.98
     }
   ],
   "recent_trades": [
