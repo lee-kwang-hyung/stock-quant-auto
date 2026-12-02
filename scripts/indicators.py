@@ -1,4 +1,4 @@
-"""공통 기술적 지표(MA/RSI/MACD/BB/ATR) 및 실전 매매 가격 시나리오 엔진 (v2.0)."""
+"""공통 기술적 지표(MA/RSI/MACD/BB/ATR/ADX/윗꼬리) 및 실전 매매 가격 시나리오 엔진 (v2.1)."""
 import numpy as np
 import pandas as pd
 
@@ -23,6 +23,23 @@ def compute_indicators(df: pd.DataFrame, rsi_period: int = 14) -> pd.DataFrame:
     ], axis=1).max(axis=1)
     out["ATR14"] = tr.rolling(14, min_periods=5).mean().fillna(close * 0.03)
     out["LOW10"] = low.rolling(10, min_periods=3).min().fillna(close * 0.94)
+
+    # ADX(14) 추세 강도 지표 (횡보장 과매매 차단용)
+    up_move = high.diff()
+    down_move = -low.diff()
+    plus_dm = pd.Series(np.where((up_move > down_move) & (up_move > 0), up_move, 0.0), index=out.index)
+    minus_dm = pd.Series(np.where((down_move > up_move) & (down_move > 0), down_move, 0.0), index=out.index)
+    atr_ewm = tr.ewm(alpha=1.0 / 14.0, min_periods=14, adjust=False).mean().replace(0, np.nan)
+    plus_di = 100.0 * (plus_dm.ewm(alpha=1.0 / 14.0, min_periods=14, adjust=False).mean() / atr_ewm)
+    minus_di = 100.0 * (minus_dm.ewm(alpha=1.0 / 14.0, min_periods=14, adjust=False).mean() / atr_ewm)
+    di_sum = (plus_di + minus_di).replace(0, np.nan)
+    dx = 100.0 * ((plus_di - minus_di).abs() / di_sum)
+    out["ADX14"] = dx.ewm(alpha=1.0 / 14.0, min_periods=14, adjust=False).mean().fillna(25.0)
+
+    # 당일 윗꼬리 비율 (가짜 돌파 · 매물대 저항 감지용)
+    bar_range = (high - low).replace(0, np.nan)
+    out["UPPER_WICK_RATIO"] = ((high - close).clip(lower=0.0) / bar_range).clip(0.0, 1.0).fillna(0.0)
+    out["BAR_RANGE_PCT"] = (bar_range / close.replace(0, np.nan)).fillna(0.0)
 
     delta = close.diff()
     gain = delta.clip(lower=0.0)
@@ -95,6 +112,9 @@ def score_latest_row(df: pd.DataFrame, strategy: dict, market: str = "KR") -> di
     ma60 = float(row["MA60"]) if pd.notna(row["MA60"]) else close
     atr14 = float(row["ATR14"]) if "ATR14" in row and pd.notna(row["ATR14"]) else close * 0.03
     low10 = float(row["LOW10"]) if "LOW10" in row and pd.notna(row["LOW10"]) else close * 0.94
+    adx14 = float(row["ADX14"]) if "ADX14" in row and pd.notna(row["ADX14"]) else 25.0
+    upper_wick = float(row["UPPER_WICK_RATIO"]) if "UPPER_WICK_RATIO" in row and pd.notna(row["UPPER_WICK_RATIO"]) else 0.0
+    bar_range_pct = float(row["BAR_RANGE_PCT"]) if "BAR_RANGE_PCT" in row and pd.notna(row["BAR_RANGE_PCT"]) else 0.0
     rsi = float(row["RSI"])
     macd_h = float(row["MACD_HIST"])
     prev_macd_h = float(prev["MACD_HIST"])
@@ -143,6 +163,16 @@ def score_latest_row(df: pd.DataFrame, strategy: dict, market: str = "KR") -> di
         score -= 8
         reasons.append(f"음봉 투매({vol_ratio:.1f}배)")
 
+    # [v2.1 차트 필터 1] 윗꼬리 가짜 돌파 차단 (장중 변동폭 2.5% 이상 & 윗꼬리 50% 이상)
+    if upper_wick >= 0.50 and bar_range_pct >= 0.025:
+        score -= 12
+        reasons.append(f"윗꼬리 매물 저항({int(round(upper_wick * 100))}%)")
+
+    # [v2.1 차트 필터 2] ADX(14) 횡보장 과매매 억제 (추세 강도 20 미만)
+    if adx14 < 20.0:
+        score -= 10
+        reasons.append(f"횡보장 약추세(ADX {adx14:.0f})")
+
     score = max(0.0, min(100.0, round(score, 1)))
     min_buy = strategy.get("min_score_buy_interest", 70)
     grade = "매수 관심" if score >= min_buy else ("관찰" if score >= 45 else "주의")
@@ -155,6 +185,8 @@ def score_latest_row(df: pd.DataFrame, strategy: dict, market: str = "KR") -> di
         "rsi": round(rsi, 1),
         "vol_ratio": round(vol_ratio, 2),
         "bb_pct": round(bb_pct * 100.0, 1),
+        "adx14": round(adx14, 1),
+        "upper_wick_pct": round(upper_wick * 100.0, 1),
         "score": score,
         "grade": grade,
         "reasons": " / ".join(reasons) if reasons else "중립 흐름",
