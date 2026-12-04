@@ -1,10 +1,10 @@
 {
   "mode": "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)",
-  "updated_kst": "2026-12-03 15:35 KST",
+  "updated_kst": "2026-12-04 09:44 KST",
   "initial_cash": 10000000,
   "cash": 3718158,
-  "total_equity": 9988108,
-  "total_return_pct": -0.12,
+  "total_equity": 10162258,
+  "total_return_pct": 1.62,
   "closed_trades": 0,
   "win_rate": null,
   "open_positions": [
@@ -13,8 +13,8 @@
       "name": "SK바이오사이언스",
       "qty": 31,
       "avg_price": 39500,
-      "cur_price": 39250,
-      "ret_pct": -0.63
+      "cur_price": 38700,
+      "ret_pct": -2.03
     },
     {
       "code": "011200",
@@ -29,16 +29,16 @@
       "name": "기아",
       "qty": 20,
       "avg_price": 98100,
-      "cur_price": 97900,
-      "ret_pct": -0.2
+      "cur_price": 99000,
+      "ret_pct": 0.92
     },
     {
       "code": "066570",
       "name": "LG전자",
       "qty": 12,
       "avg_price": 154500,
-      "cur_price": 149900,
-      "ret_pct": -2.98
+      "cur_price": 164000,
+      "ret_pct": 6.15
     }
   ],
   "recent_trades": [
