@@ -1,10 +1,10 @@
 {
   "mode": "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)",
-  "updated_kst": "2026-12-10 05:12 KST",
+  "updated_kst": "2026-12-10 23:01 KST",
   "initial_cash": 10000000,
   "cash": 5566297,
-  "total_equity": 10012297,
-  "total_return_pct": 0.12,
+  "total_equity": 10057097,
+  "total_return_pct": 0.57,
   "closed_trades": 2,
   "win_rate": 50.0,
   "open_positions": [
@@ -13,24 +13,24 @@
       "name": "HMM",
       "qty": 28,
       "avg_price": 22150,
-      "cur_price": 24800,
-      "ret_pct": 11.96
+      "cur_price": 24700,
+      "ret_pct": 11.51
     },
     {
       "code": "000270",
       "name": "기아",
       "qty": 20,
       "avg_price": 98100,
-      "cur_price": 98300,
-      "ret_pct": 0.2
+      "cur_price": 98100,
+      "ret_pct": 0.0
     },
     {
       "code": "066570",
       "name": "LG전자",
       "qty": 12,
       "avg_price": 154500,
-      "cur_price": 148800,
-      "ret_pct": -3.69
+      "cur_price": 153100,
+      "ret_pct": -0.91
     }
   ],
   "recent_trades": [
