@@ -1,0 +1,31 @@
+{
+  "version": "6.7",
+  "mode": "paper",
+  "live_trading_approved": false,
+  "approved_by_user": true,
+  "daily_loss_limit_pct": -2.5,
+  "weekly_loss_limit_pct": -5.0,
+  "risk_per_trade_pct": 1.5,
+  "max_single_order_krw": 2500000,
+  "max_same_sector": 2,
+  "max_feed_age_minutes": 25,
+  "max_positions_by_regime": {
+    "bull": 4,
+    "sideways": 3,
+    "bear": 2
+  },
+  "max_weight_by_regime": {
+    "bull": 0.22,
+    "sideways": 0.15,
+    "bear": 0.1
+  },
+  "gap_filter": {
+    "min_day_change_pct": -4.0,
+    "max_day_change_pct": 8.0
+  },
+  "emergency_stop_policy": {
+    "enabled": false,
+    "cancel_open_orders": true,
+    "positions_action": "hold_with_stop"
+  }
+}

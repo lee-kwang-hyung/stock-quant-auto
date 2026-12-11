@@ -21,12 +21,22 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_pwa_feed import decrypt_envelope
+from execution_guard import (
+    OrderAuditLogger,
+    check_feed_freshness,
+    compute_atr_risk_allocation,
+    handle_emergency_stop,
+    load_approved_limits,
+    safe_execute_order,
+    update_daily_loss_guard,
+)
 
 # [영구 안전 잠금] 실전 도메인(:9443) 및 실전 TR_ID(TTTC*) 사용 금지 — 오직 모의투자 전용!
 PAPER_BASE_URL = "https://openapivts.koreainvestment.com:29443"
 TR_BUY_PAPER = "VTTC0012U"      # 2026 신형 모의투자 국내주식 현금 매수
 TR_SELL_PAPER = "VTTC0011U"     # 2026 신형 모의투자 국내주식 현금 매도
 TR_BALANCE_PAPER = "VTTC8434R"  # 모의투자 국내주식 잔고 조회
+TR_DAILY_CCLD_PAPER = "VTTC8001R"  # 모의투자 국내주식 일별 주문체결 조회 (선조회용)
 
 MAX_POSITIONS = 4
 MAX_WEIGHT_PER_STOCK = 0.22
@@ -274,6 +284,44 @@ class KisPaperClient:
         r.raise_for_status()
         return r.json()
 
+    def inquire_daily_orders(self, code: str = "", side: str = "") -> list[dict]:
+        """모의투자 당일 주문·체결 내역 조회 (응답 불명확 시 중복 주문 방지 선조회용)."""
+        assert TR_DAILY_CCLD_PAPER.startswith("VTTC"), "Safety lock: Only paper TR_IDs (VTTC*) allowed!"
+        today_ymd = (dt.datetime.utcnow() + dt.timedelta(hours=9)).strftime("%Y%m%d")
+        url = f"{PAPER_BASE_URL}/uapi/domestic-stock/v1/trading/inquire-daily-ccld"
+        params = {
+            "CANO": self.cano,
+            "ACNT_PRDT_CD": self.acnt_prdt_cd,
+            "INQR_STRT_DT": today_ymd,
+            "INQR_END_DT": today_ymd,
+            "SLL_BUY_DVSN_CD": "02" if side == "BUY" else ("01" if side == "SELL" else "00"),
+            "INQR_DVSN": "00",
+            "PDNO": code,
+            "CCLD_DVSN": "00",
+            "ORD_GNO_BRNO": "",
+            "ODNO": "",
+            "INQR_DVSN_3": "00",
+            "INQR_DVSN_1": "",
+            "CTX_AREA_FK100": "",
+            "CTX_AREA_NK100": "",
+        }
+        r = requests.get(url, headers=self._headers(TR_DAILY_CCLD_PAPER), params=params, timeout=10)
+        r.raise_for_status()
+        data = r.json()
+        rows = data.get("output1") or []
+        if code:
+            rows = [row for row in rows if str(row.get("pdno", "")).strip() == str(code).strip()]
+        return rows
+
+    def cancel_open_orders(self) -> int:
+        """비상정지 시 당일 미체결 주문 수를 조회/기록합니다 (모의 시장가 특성상 미체결 잔량 점검)."""
+        try:
+            rows = self.inquire_daily_orders()
+            open_cnt = sum(1 for r in rows if int(float(r.get("rmn_qty") or 0)) > 0)
+            return open_cnt
+        except Exception:
+            return 0
+
 
 def plan_paper_orders(
     cash: float,
@@ -286,6 +334,7 @@ def plan_paper_orders(
     sector_map: dict | None = None,
     allow_new_buys: bool = True,
     blocked_buy_codes: set | None = None,
+    approved_limits: dict | None = None,
 ) -> list:
     """
     수익 실현형 스윙·로테이션 주문 계획 생성:
@@ -461,7 +510,21 @@ def plan_paper_orders(
         price = float(price_map.get(code) or cand.get("price_num") or 0)
         if price <= 0:
             continue
-        alloc = min(est_cash * 0.98, max_per_stock)
+        if approved_limits:
+            max_ord_krw = float(approved_limits.get("max_single_order_krw") or max_per_stock)
+            risk_pct = float(approved_limits.get("risk_per_trade_pct") or 1.5)
+            atr_pct_val = cand.get("atr_pct")
+            alloc = compute_atr_risk_allocation(
+                total_equity=total_equity,
+                est_cash=est_cash,
+                max_weight=rules["max_weight"],
+                max_single_order_krw=max_ord_krw,
+                stop_loss_pct=stop_loss_line,
+                risk_per_trade_pct=risk_pct,
+                atr_pct=atr_pct_val,
+            )
+        else:
+            alloc = min(est_cash * 0.98, max_per_stock)
         qty = int(alloc // (price * (1.0 + FEE_RATE)))
         if qty <= 0:
             continue
@@ -651,11 +714,34 @@ def run_paper_autotrader(
         int(p.get("qty", 0)) * float(price_map.get(c) or p.get("cur_price") or p.get("avg_price") or 0)
         for c, p in (ledger.get("positions") or {}).items()
     )
+    approved_limits = load_approved_limits(ROOT / "config/approved_limits.json")
+    audit_logger = OrderAuditLogger(ledger_path.parent / "order_audit_log.jsonl")
+
+    # v6.7 비상정지 확인 (환경변수 EMERGENCY_STOP=1 또는 approved_limits.json 설정)
+    em_policy = dict(approved_limits.get("emergency_stop_policy") or {})
+    if os.environ.get("EMERGENCY_STOP", "").strip() == "1":
+        em_policy["enabled"] = True
+
+    # v6.7 시세 지연 차단 (원칙 4)
+    feed_updated = str(payload.get("updated_kst") or env.get("updated_kst") or "")
+    feed_fresh, feed_age_min, feed_reason = check_feed_freshness(
+        feed_updated, now_dt, max_age_minutes=int(approved_limits.get("max_feed_age_minutes", 25))
+    )
+    if not feed_fresh:
+        print(f"[v6.7 시세 지연 차단] {feed_reason} -> 이번 회차 신규 매수 전면 중단")
+
+    # v6.7 일일 손실 한도 & 주간 서킷브레이커 (원칙 1·5)
+    daily_limit = float(approved_limits.get("daily_loss_limit_pct", -2.5))
+    daily_blocked, daily_ret_pct = update_daily_loss_guard(ledger, est_total_eq, today_date, daily_limit_pct=daily_limit)
     cb_active, weekly_ret_pct = _update_weekly_circuit_breaker(ledger, est_total_eq, today_date)
     if _is_opening_no_buy_window(now_hhmm):
         print(f"[v6.3 방어] 장 초반({now_hhmm} KST) 호가 공백 구간 -> 매도/손절만 실행, 신규 매수 보류")
+    if daily_blocked:
+        print(f"[v6.7 일일 손실 한도] 당일 수익률 {daily_ret_pct:+.2f}% (한도 {daily_limit}%) -> 오늘 신규 매수 차단")
     if cb_active:
         print(f"[v6.4 서킷브레이커] 주간 수익률 {weekly_ret_pct:+.2f}% (기준 {WEEKLY_CIRCUIT_BREAKER_PCT}%) -> 이번 주 신규 매수 중단")
+
+    allow_new_buys = (not cb_active) and (not daily_blocked) and feed_fresh and (not em_policy.get("enabled", False))
     blocked_buy_codes = set(ledger.get("bought_today_codes") or []) if ledger.get("bought_today_date") == today_date else set()
 
     app_key = os.environ.get("KIS_PAPER_APP_KEY", "").strip()
@@ -677,16 +763,24 @@ def run_paper_autotrader(
                 else:
                     pos["entry_date"] = today_date
                     pos["peak_ret_pct"] = 0.0
-            orders = plan_paper_orders(cash, positions, candidates, price_map, kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm, sector_map=sector_map, allow_new_buys=not cb_active, blocked_buy_codes=blocked_buy_codes)
-            executed = []
-            for od in orders:
-                try:
-                    resp = client.place_market_order(od["side"], od["code"], od["qty"])
-                    if str(resp.get("rt_cd")) == "0":
-                        executed.append(od)
-                except Exception as e:
-                    print(f"[KIS 모의 주문 경고] {od['name']}: {e}")
-            ledger["mode"] = "한국투자증권 KIS 모의투자 API"
+
+            if em_policy.get("enabled", False):
+                em_res = handle_emergency_stop(client, positions, price_map, em_policy, logger=audit_logger, ts_kst=now_kst)
+                executed = em_res["executed_orders"]
+                ledger["mode"] = f"비상정지 ({em_res['positions_action']})"
+            else:
+                orders = plan_paper_orders(
+                    cash, positions, candidates, price_map,
+                    kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm,
+                    sector_map=sector_map, allow_new_buys=allow_new_buys,
+                    blocked_buy_codes=blocked_buy_codes, approved_limits=approved_limits,
+                )
+                executed = []
+                for od in orders:
+                    res = safe_execute_order(client, od, logger=audit_logger, ts_kst=now_kst)
+                    if res["filled_qty"] > 0:
+                        executed.append(res["order"])
+                ledger["mode"] = "한국투자증권 KIS 모의투자 API v6.7"
             ledger["cash"] = cash
             ledger["positions"] = positions
             ledger, summary = apply_orders_to_local_ledger(ledger, executed, price_map, now_kst)
@@ -698,8 +792,22 @@ def run_paper_autotrader(
             ledger["last_error"] = f"{now_kst}: {e}"
             ledger, summary = apply_orders_to_local_ledger(ledger, [], price_map, now_kst)
     else:
-        ledger["mode"] = "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)"
-        orders = plan_paper_orders(ledger["cash"], ledger["positions"], candidates, price_map, kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm, sector_map=sector_map, allow_new_buys=not cb_active, blocked_buy_codes=blocked_buy_codes)
+        if em_policy.get("enabled", False):
+            em_res = handle_emergency_stop(None, ledger.get("positions") or {}, price_map, em_policy, logger=audit_logger, ts_kst=now_kst)
+            orders = em_res["executed_orders"]
+            ledger["mode"] = f"비상정지 ({em_res['positions_action']})"
+        else:
+            ledger["mode"] = "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)"
+            orders = plan_paper_orders(
+                ledger["cash"], ledger["positions"], candidates, price_map,
+                kr_regime=kr_regime, today_date=today_date, now_hhmm=now_hhmm,
+                sector_map=sector_map, allow_new_buys=allow_new_buys,
+                blocked_buy_codes=blocked_buy_codes, approved_limits=approved_limits,
+            )
+            for od in orders:
+                audit_logger.record("SIGNAL", od, {"sim": True}, ts_kst=now_kst)
+                audit_logger.record("SUBMITTED", od, {"sim": True}, ts_kst=now_kst)
+                audit_logger.record("FILLED", od, {"filled_qty": od["qty"], "sim": True}, ts_kst=now_kst)
         ledger, summary = apply_orders_to_local_ledger(ledger, orders, price_map, now_kst)
         print(f"[로컬 모의시뮬 완료] 가상 체결 {len(orders)}건 · 총자산 {summary['total_equity']:,}원 ({summary['total_return_pct']}%)")
 

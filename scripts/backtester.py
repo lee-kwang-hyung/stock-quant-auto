@@ -285,6 +285,229 @@ def backtest_v63_portfolio(
     }
 
 
+
+
+def _run_portfolio_window(
+    ind_map: dict[str, pd.DataFrame],
+    meta_map: dict[str, dict],
+    sector_map: dict[str, str],
+    sim_dates: list,
+    strategy: dict,
+    slippage_rate: float = LIVE_SLIPPAGE_RATE,
+    approved_limits: dict | None = None,
+) -> dict:
+    """지정된 날짜 구간(sim_dates)에서 v6.7 동일 코드 포트폴리오 백테스트를 수행합니다."""
+    if len(sim_dates) < 20:
+        return {}
+    ledger = {
+        "initial_cash": kpt.INITIAL_SIM_CASH,
+        "cash": kpt.INITIAL_SIM_CASH,
+        "positions": {},
+        "trades": [],
+        "wins": 0,
+        "losses": 0,
+    }
+    equity_curve = []
+    cb_trigger_weeks = set()
+    daily_block_days = 0
+    gross_profit = 0.0
+    gross_loss = 0.0
+
+    bh_rets = []
+    for code, df in ind_map.items():
+        sub = df.loc[(df.index >= sim_dates[0]) & (df.index <= sim_dates[-1])]
+        if len(sub) >= 2 and float(sub["Close"].iloc[0]) > 0:
+            bh_rets.append(((float(sub["Close"].iloc[-1]) / float(sub["Close"].iloc[0])) - 1.0) * 100.0)
+    benchmark_bh_pct = round(float(np.mean(bh_rets)), 2) if bh_rets else 0.0
+
+    daily_limit = float((approved_limits or {}).get("daily_loss_limit_pct", -2.5))
+
+    for cur_dt in sim_dates:
+        today_str = pd.Timestamp(cur_dt).strftime("%Y-%m-%d")
+        price_map = {}
+        candidates = []
+        day_rows = []
+
+        for code, df in ind_map.items():
+            if cur_dt not in df.index:
+                continue
+            loc = df.index.get_loc(cur_dt)
+            if isinstance(loc, slice):
+                loc = loc.stop - 1
+            if loc < 60:
+                continue
+            sub = df.iloc[max(0, loc - 65): loc + 1]
+            row = sub.iloc[-1]
+            prev = sub.iloc[-2]
+            close_p = float(row["Close"])
+            prev_c = float(prev["Close"])
+            if close_p <= 0:
+                continue
+            day_rows.append(row)
+            price_map[code] = close_p
+            res = score_latest_row(sub, strategy, market="KR")
+            chg_pct = ((close_p / prev_c) - 1.0) * 100.0 if prev_c > 0 else 0.0
+            atr_val = float(row["ATR14"]) if "ATR14" in row and pd.notna(row["ATR14"]) else close_p * 0.03
+            atr_pct = (atr_val / close_p) * 100.0 if close_p > 0 else 3.0
+            meta = meta_map[code]
+            sc_val = float(res.get("score", 50))
+            gr_val = str(res.get("grade", "관찰"))
+            mapped_status = "buy" if (gr_val == "매수 관심" or sc_val >= 70) else ("watch" if (gr_val == "관찰" or sc_val >= 45) else "caution")
+            candidates.append({
+                "market": "KR",
+                "symbol": meta["symbol"],
+                "name": meta["name"],
+                "sector": meta.get("sector", ""),
+                "status": mapped_status,
+                "score": sc_val,
+                "price_num": close_p,
+                "change_pct": round(chg_pct, 2),
+                "atr_pct": round(atr_pct, 2),
+                "trust_label": "우량",
+            })
+
+        if not price_map:
+            continue
+
+        kr_regime = _infer_kr_regime(day_rows)
+        est_eq = float(ledger["cash"]) + sum(
+            int(p["qty"]) * float(price_map.get(c) or p.get("cur_price") or p.get("avg_price") or 0)
+            for c, p in ledger["positions"].items()
+        )
+        cb_active, _ = kpt._update_weekly_circuit_breaker(ledger, est_eq, today_str)
+        if cb_active:
+            cb_trigger_weeks.add(ledger.get("weekly_key"))
+        daily_blocked, _ = kpt.update_daily_loss_guard(ledger, est_eq, today_str, daily_limit_pct=daily_limit)
+        if daily_blocked:
+            daily_block_days += 1
+
+        orders = kpt.plan_paper_orders(
+            ledger["cash"],
+            ledger["positions"],
+            candidates,
+            price_map,
+            kr_regime=kr_regime,
+            today_date=today_str,
+            now_hhmm="10:05",
+            sector_map=sector_map,
+            allow_new_buys=(not cb_active) and (not daily_blocked),
+            approved_limits=approved_limits,
+        )
+
+        slipped_orders = []
+        for od in orders:
+            od_copy = dict(od)
+            raw_p = float(od_copy["price"])
+            od_copy["price"] = round(raw_p * (1.0 + slippage_rate), 2) if od_copy["side"] == "BUY" else round(raw_p * (1.0 - slippage_rate), 2)
+            slipped_orders.append(od_copy)
+
+        now_kst_str = f"{today_str} 10:05 KST"
+        ledger, summary = kpt.apply_orders_to_local_ledger(ledger, slipped_orders, price_map, now_kst_str)
+        for tr in ledger["trades"]:
+            if tr.get("time") != now_kst_str:
+                break
+            if tr.get("side") == "SELL":
+                pnl = float(tr.get("pnl", 0))
+                if pnl > 0:
+                    gross_profit += pnl
+                elif pnl < 0:
+                    gross_loss += abs(pnl)
+
+        equity_curve.append(float(summary["total_equity"]))
+
+    if not equity_curve:
+        return {}
+
+    eq_s = pd.Series(equity_curve)
+    total_ret_pct = ((float(eq_s.iloc[-1]) / float(kpt.INITIAL_SIM_CASH)) - 1.0) * 100.0
+    mdd_pct = float(((eq_s / eq_s.cummax()) - 1.0).min()) * 100.0
+    wins = int(ledger.get("wins", 0))
+    losses = int(ledger.get("losses", 0))
+    closed_trades = wins + losses
+    win_rate_pct = (wins / closed_trades * 100.0) if closed_trades > 0 else 0.0
+    profit_factor = round(gross_profit / gross_loss, 2) if gross_loss > 0 else (99.0 if gross_profit > 0 else 0.0)
+
+    pass_sample = closed_trades >= 30
+    pass_win = (win_rate_pct >= 50.0) or (win_rate_pct >= 45.0 and profit_factor >= 1.8)
+    pass_pf = profit_factor >= 1.5
+    pass_mdd = mdd_pct >= -10.0
+    live_ready = pass_sample and pass_win and pass_pf and pass_mdd
+
+    return {
+        "period_days": len(equity_curve),
+        "start_date": pd.Timestamp(sim_dates[0]).strftime("%Y-%m-%d"),
+        "end_date": pd.Timestamp(sim_dates[-1]).strftime("%Y-%m-%d"),
+        "initial_cash": kpt.INITIAL_SIM_CASH,
+        "final_equity": round(float(eq_s.iloc[-1])),
+        "total_return_pct": round(total_ret_pct, 2),
+        "benchmark_bh_pct": benchmark_bh_pct,
+        "alpha_pct": round(total_ret_pct - benchmark_bh_pct, 2),
+        "closed_trades": closed_trades,
+        "wins": wins,
+        "losses": losses,
+        "win_rate_pct": round(win_rate_pct, 1),
+        "profit_factor": profit_factor,
+        "mdd_pct": round(mdd_pct, 2),
+        "slippage_pct": round(slippage_rate * 100.0, 2),
+        "circuit_breaker_weeks": len(cb_trigger_weeks),
+        "daily_block_days": daily_block_days,
+        "live_ready_pass": live_ready,
+    }
+
+
+def backtest_walk_forward_split(
+    kr_items: list[dict],
+    kr_dfs: dict[str, pd.DataFrame],
+    strategy: dict,
+    train_ratio: float = 0.60,
+    slippage_rate: float = LIVE_SLIPPAGE_RATE,
+) -> dict:
+    """
+    원칙 2 Walk-Forward 분할 검증:
+    전체 3년 데이터를 규칙 도출 구간(Train/In-Sample, 앞 60%)과 미노출 검증 구간(Test/Out-of-Sample, 뒤 40%)으로 분리해
+    수수료·매도세·슬리피지(왕복 ~0.81%) 반영 성과를 각각 산출합니다.
+    """
+    ind_map: dict[str, pd.DataFrame] = {}
+    meta_map: dict[str, dict] = {}
+    sector_map: dict[str, str] = {}
+    for item in kr_items:
+        sym = str(item.get("symbol", ""))
+        code = sym.split(".")[0].strip()
+        df = kr_dfs.get(sym)
+        if df is None or df.empty or len(df) < 80:
+            continue
+        ind_map[code] = compute_indicators(df, rsi_period=int(strategy.get("rsi_period", 14)))
+        meta_map[code] = item
+        if item.get("sector"):
+            sector_map[code] = str(item["sector"]).strip()
+
+    if len(ind_map) < 2:
+        return {}
+
+    all_dates = sorted(set().union(*(df.index.tolist() for df in ind_map.values())))
+    usable = all_dates[60:]
+    if len(usable) < 60:
+        return {}
+
+    split_idx = int(len(usable) * train_ratio)
+    train_dates = usable[:split_idx]
+    test_dates = usable[split_idx:]
+    limits = kpt.load_approved_limits(ROOT / "config/approved_limits.json")
+
+    train_res = _run_portfolio_window(ind_map, meta_map, sector_map, train_dates, strategy, slippage_rate=slippage_rate, approved_limits=limits)
+    test_res = _run_portfolio_window(ind_map, meta_map, sector_map, test_dates, strategy, slippage_rate=slippage_rate, approved_limits=limits)
+    if not test_res:
+        return {}
+
+    out = dict(test_res)
+    out["train_in_sample"] = train_res
+    out["test_out_of_sample"] = test_res
+    out["overfit_warning"] = bool(
+        train_res and (train_res.get("total_return_pct", 0) > 0) and (test_res.get("total_return_pct", 0) < 0)
+    )
+    return out
+
+
 def fetch_3y_yfinance(symbol: str) -> pd.DataFrame:
     if str(symbol).endswith((".KS", ".KQ")):
         df_kr = fetch_kr_ohlcv_exact(symbol, count=750)
@@ -318,8 +541,10 @@ def run_backtest(config_path: pathlib.Path, out_dir: pathlib.Path, data_dir: pat
 
     results.sort(key=lambda x: x["strategy_ret_pct"], reverse=True)
 
-    # v6.3 동일 코드 1년 포트폴리오 백테스트 (실전 슬리피지 0.3% 반영)
-    v63_summary = backtest_v63_portfolio(cfg.get("kr_tickers", []), kr_dfs, strategy)
+    # v6.7 Walk-Forward 학습(60%) / 미노출 검증(40%) 분할 백테스트 (실전 슬리피지 0.3% 반영)
+    v63_summary = backtest_walk_forward_split(cfg.get("kr_tickers", []), kr_dfs, strategy)
+    if not v63_summary:
+        v63_summary = backtest_v63_portfolio(cfg.get("kr_tickers", []), kr_dfs, strategy)
 
     data_dir.mkdir(parents=True, exist_ok=True)
     csv_path = data_dir / "backtest_results.csv"
@@ -341,8 +566,23 @@ def run_backtest(config_path: pathlib.Path, out_dir: pathlib.Path, data_dir: pat
 
     if v63_summary:
         verdict = "✅ 실전 소액 전환 합격선 통과" if v63_summary["live_ready_pass"] else "⚠️ 합격선 미달 (모의 검증 및 파라미터 점검 필요)"
+        tr_s = v63_summary.get("train_in_sample") or {}
+        te_s = v63_summary.get("test_out_of_sample") or v63_summary
+        wf_lines = []
+        if tr_s and te_s:
+            ov_txt = "⚠️ 과최적화 경고(학습 + / 검증 -)" if v63_summary.get("overfit_warning") else "정상 범위"
+            wf_lines = [
+                f"- **Walk-Forward 분할 검증 상태:** {ov_txt}",
+                "",
+                "| 구간 | 기간 | 순수익률 | B&H 대비 알파 | 거래 수 | 승률 | 손익비(PF) | MDD |",
+                "| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |",
+                f"| 학습(In-Sample 60%) | {tr_s['start_date']} ~ {tr_s['end_date']} | {tr_s['total_return_pct']:+.2f}% | {tr_s['alpha_pct']:+.2f}%p | {tr_s['closed_trades']}건 | {tr_s['win_rate_pct']:.1f}% | {tr_s['profit_factor']:.2f} | {tr_s['mdd_pct']:.2f}% |",
+                f"| **검증(Out-of-Sample 40%)** | **{te_s['start_date']} ~ {te_s['end_date']}** | **{te_s['total_return_pct']:+.2f}%** | **{te_s['alpha_pct']:+.2f}%p** | **{te_s['closed_trades']}건** | **{te_s['win_rate_pct']:.1f}%** | **{te_s['profit_factor']:.2f}** | **{te_s['mdd_pct']:.2f}%** |",
+                "",
+            ]
         lines += [
-            "## 1. v6.6 모의 자동매매 동일 코드 1년 포트폴리오 백테스트 (실전 슬리피지 0.3% 반영)",
+            "## 1. v6.7 Walk-Forward 학습/검증 분할 포트폴리오 백테스트 (왕복 비용 ~0.81% 반영)",
+            *wf_lines,
             "",
             f"- **기간:** {v63_summary['start_date']} ~ {v63_summary['end_date']} ({v63_summary['period_days']}영업일)",
             f"- **최종 판정:** {verdict}",
