@@ -1,39 +1,43 @@
 {
   "mode": "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)",
-  "updated_kst": "2026-12-11 07:09 KST",
+  "updated_kst": "2026-12-11 23:37 KST",
   "initial_cash": 10000000,
-  "cash": 5566297,
-  "total_equity": 10057097,
-  "total_return_pct": 0.57,
-  "closed_trades": 2,
+  "cash": 8004333,
+  "total_equity": 9968333,
+  "total_return_pct": -0.32,
+  "closed_trades": 4,
   "win_rate": 50.0,
   "open_positions": [
-    {
-      "code": "011200",
-      "name": "HMM",
-      "qty": 28,
-      "avg_price": 22150,
-      "cur_price": 24700,
-      "ret_pct": 11.51
-    },
     {
       "code": "000270",
       "name": "기아",
       "qty": 20,
       "avg_price": 98100,
-      "cur_price": 98100,
-      "ret_pct": 0.0
-    },
-    {
-      "code": "066570",
-      "name": "LG전자",
-      "qty": 12,
-      "avg_price": 154500,
-      "cur_price": 153100,
-      "ret_pct": -0.91
+      "cur_price": 98200,
+      "ret_pct": 0.1
     }
   ],
   "recent_trades": [
+    {
+      "time": "2026-12-11 23:37 KST",
+      "side": "SELL",
+      "code": "066570",
+      "name": "LG전자",
+      "qty": 12,
+      "price": 147800,
+      "pnl": -83859,
+      "reason": "원금 방어 손절 (-4.3%)"
+    },
+    {
+      "time": "2026-12-11 23:37 KST",
+      "side": "SELL",
+      "code": "011200",
+      "name": "HMM",
+      "qty": 28,
+      "price": 23900,
+      "pnl": 47695,
+      "reason": "수익 잠금 트레일링 (고점 +12.0% -> +7.9%)"
+    },
     {
       "time": "2026-12-07 16:32 KST",
       "side": "SELL",
