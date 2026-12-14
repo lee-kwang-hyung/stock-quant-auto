@@ -1,19 +1,59 @@
 {
   "initial_cash": 10000000.0,
-  "cash": 8004333.49,
+  "cash": 5163107.37,
   "positions": {
     "000270": {
       "code": "000270",
       "name": "기아",
       "qty": 20,
       "avg_price": 98100.0,
-      "cur_price": 98200.0,
+      "cur_price": 99000.0,
       "half_sold": false,
       "entry_date": "2026-11-30",
       "peak_ret_pct": 2.45
+    },
+    "373220": {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "qty": 4,
+      "avg_price": 343000.0,
+      "cur_price": 343000.0,
+      "half_sold": false,
+      "entry_date": "2026-12-14",
+      "peak_ret_pct": 0.0
+    },
+    "196170": {
+      "code": "196170",
+      "name": "알테오젠",
+      "qty": 8,
+      "avg_price": 183600.0,
+      "cur_price": 183600.0,
+      "half_sold": false,
+      "entry_date": "2026-12-14",
+      "peak_ret_pct": 0.0
     }
   },
   "trades": [
+    {
+      "time": "2026-12-14 22:33 KST",
+      "side": "BUY",
+      "code": "196170",
+      "name": "알테오젠",
+      "qty": 8,
+      "price": 183600,
+      "pnl": 0,
+      "reason": "보수 스윙 모드(혼조장) · 매수신호 (82점)"
+    },
+    {
+      "time": "2026-12-14 22:33 KST",
+      "side": "BUY",
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "qty": 4,
+      "price": 343000,
+      "pnl": 0,
+      "reason": "보수 스윙 모드(혼조장) · 매수신호 (82점)"
+    },
     {
       "time": "2026-12-11 23:37 KST",
       "side": "SELL",
@@ -97,15 +137,18 @@
   ],
   "wins": 2,
   "losses": 2,
-  "mode": "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)",
-  "updated_kst": "2026-12-11 23:37 KST",
-  "weekly_key": "2026-W50",
-  "weekly_start_equity": 10039031.92,
-  "weekly_return_pct": -0.66,
+  "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
+  "updated_kst": "2026-12-14 22:33 KST",
+  "weekly_key": "2026-W51",
+  "weekly_start_equity": 9984333.49,
+  "weekly_return_pct": 0.0,
   "weekly_circuit_breaker": false,
-  "bought_today_date": "2026-11-30",
+  "bought_today_date": "2026-12-14",
   "bought_today_codes": [
-    "000270",
-    "066570"
-  ]
+    "196170",
+    "373220"
+  ],
+  "daily_date": "2026-12-14",
+  "daily_start_equity": 9984333.49,
+  "daily_loss_blocked": false
 }

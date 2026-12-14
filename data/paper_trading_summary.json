@@ -1,10 +1,10 @@
 {
-  "mode": "로컬 가상 시뮬레이터 v6.6 (1,000만 원 · 손익비·MDD 방어형)",
-  "updated_kst": "2026-12-11 23:37 KST",
+  "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
+  "updated_kst": "2026-12-14 22:33 KST",
   "initial_cash": 10000000,
-  "cash": 8004333,
-  "total_equity": 9968333,
-  "total_return_pct": -0.32,
+  "cash": 5163107,
+  "total_equity": 9983907,
+  "total_return_pct": -0.16,
   "closed_trades": 4,
   "win_rate": 50.0,
   "open_positions": [
@@ -13,11 +13,47 @@
       "name": "기아",
       "qty": 20,
       "avg_price": 98100,
-      "cur_price": 98200,
-      "ret_pct": 0.1
+      "cur_price": 99000,
+      "ret_pct": 0.92
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "qty": 4,
+      "avg_price": 343000,
+      "cur_price": 343000,
+      "ret_pct": 0.0
+    },
+    {
+      "code": "196170",
+      "name": "알테오젠",
+      "qty": 8,
+      "avg_price": 183600,
+      "cur_price": 183600,
+      "ret_pct": 0.0
     }
   ],
   "recent_trades": [
+    {
+      "time": "2026-12-14 22:33 KST",
+      "side": "BUY",
+      "code": "196170",
+      "name": "알테오젠",
+      "qty": 8,
+      "price": 183600,
+      "pnl": 0,
+      "reason": "보수 스윙 모드(혼조장) · 매수신호 (82점)"
+    },
+    {
+      "time": "2026-12-14 22:33 KST",
+      "side": "BUY",
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "qty": 4,
+      "price": 343000,
+      "pnl": 0,
+      "reason": "보수 스윙 모드(혼조장) · 매수신호 (82점)"
+    },
     {
       "time": "2026-12-11 23:37 KST",
       "side": "SELL",
