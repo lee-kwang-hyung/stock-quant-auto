@@ -2,11 +2,21 @@ name: kis-paper-autotrade
 
 on:
   workflow_dispatch:
+    inputs:
+      exit_only:
+        description: '매도·손절만 실행 (신규 매수 차단: 1 / 정상 실행: 0)'
+        required: false
+        default: '0'
+      emergency_stop:
+        description: '비상정지 강제 발동 (1: 발동 / 0: 정상)'
+        required: false
+        default: '0'
   schedule:
-    # UTC 00:05~05:35 = 한국시간(KST) 평일 09:05~14:35 (30분 간격)
-    - cron: '5,35 0-5 * * 1-5'
-    # UTC 06:05, 06:20 = 한국시간(KST) 평일 15:05, 15:20 (장 마감 전 점검)
-    - cron: '5,20 6 * * 1-5'
+    # [v6.7 저회전 1일 2회 구조] 장중 30분 노이즈 매매 폐지 -> 거래비용(왕복 0.81%) 대폭 절감
+    # 1) UTC 00:20 = KST 평일 09:20 (장 초반 호가 공백 종료 후 1회 진입 + 보유종목 점검)
+    - cron: '20 0 * * 1-5'
+    # 2) UTC 05:50 = KST 평일 14:50 (오후장 매도·손절·트레일링 전용 점검, 신규 매수 자동 차단)
+    - cron: '50 5 * * 1-5'
 
 permissions:
   contents: write
@@ -35,17 +45,28 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      - name: Run KIS Paper Autotrade (Mock Only)
+      - name: Run KIS Paper Autotrade v6.7 (Mock Only - Low Turnover)
         env:
           TZ: Asia/Seoul
           APP_PIN: ${{ secrets.APP_PIN }}
           KIS_PAPER_APP_KEY: ${{ secrets.KIS_PAPER_APP_KEY }}
           KIS_PAPER_APP_SECRET: ${{ secrets.KIS_PAPER_APP_SECRET }}
           KIS_PAPER_ACCOUNT_NO: ${{ secrets.KIS_PAPER_ACCOUNT_NO }}
+          INPUT_EXIT_ONLY: ${{ github.event.inputs.exit_only }}
+          EMERGENCY_STOP: ${{ github.event.inputs.emergency_stop }}
         run: |
+          KST_HOUR=$(date +%H)
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$KST_HOUR" -ge 14 ]; then
+            export EXIT_ONLY=1
+          elif [ "$INPUT_EXIT_ONLY" = "1" ]; then
+            export EXIT_ONLY=1
+          else
+            export EXIT_ONLY=0
+          fi
+          echo "Execution Mode -> Event=$GITHUB_EVENT_NAME | KST_HOUR=$KST_HOUR | EXIT_ONLY=$EXIT_ONLY | EMERGENCY_STOP=${EMERGENCY_STOP:-0}"
           python scripts/kis_paper_trader.py
 
-      - name: Commit and push paper trade results
+      - name: Commit and push paper trade results & 4-stage audit log
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,9 +75,12 @@ jobs:
           git checkout -- docs/data/live_feed.json 2>/dev/null || true
 
           git add data/paper_ledger.json data/paper_trading_summary.json
+          if [ -f data/order_audit_log.jsonl ]; then
+            git add data/order_audit_log.jsonl
+          fi
 
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update KIS paper autotrade report [skip ci]"
+            git commit -m "chore: update KIS paper autotrade v6.7 report [skip ci]"
             git pull --rebase origin main
             git push origin main
           else

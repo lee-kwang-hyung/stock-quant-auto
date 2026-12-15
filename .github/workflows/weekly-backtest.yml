@@ -19,14 +19,16 @@ jobs:
           python-version: "3.11"
       - name: Install packages
         run: pip install -r requirements.txt
-      - name: Run 3-year KR/US strategy backtest
+      - name: Run full 47-test verification & Walk-Forward 3-year backtest
         run: |
           python scripts/self_test.py
+          python scripts/test_kis_paper_trader.py
+          python scripts/test_v67_guards_and_faults.py
           python scripts/backtester.py
       - name: Commit backtest summary
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/ data/
-          git diff --cached --quiet || git commit -m "data: weekly 3y stock backtest report"
+          git diff --cached --quiet || git commit -m "data: weekly 3y Walk-Forward backtest report"
           git push
