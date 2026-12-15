@@ -1,0 +1,3 @@
+{"ts_kst": "2026-12-15 23:02 KST", "stage": "SIGNAL", "side": "BUY", "code": "068270", "name": "셀트리온", "qty": 6, "price": 226500.0, "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)", "detail": {"sim": true}}
+{"ts_kst": "2026-12-15 23:02 KST", "stage": "SUBMITTED", "side": "BUY", "code": "068270", "name": "셀트리온", "qty": 6, "price": 226500.0, "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)", "detail": {"sim": true}}
+{"ts_kst": "2026-12-15 23:02 KST", "stage": "FILLED", "side": "BUY", "code": "068270", "name": "셀트리온", "qty": 6, "price": 226500.0, "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)", "detail": {"filled_qty": 6, "sim": true}}

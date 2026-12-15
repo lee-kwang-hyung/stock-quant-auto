@@ -1,9 +1,9 @@
 {
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-15 09:56 KST",
+  "updated_kst": "2026-12-15 23:02 KST",
   "initial_cash": 10000000,
-  "cash": 7139246,
-  "total_equity": 9980046,
+  "cash": 5780043,
+  "total_equity": 9979843,
   "total_return_pct": -0.2,
   "closed_trades": 5,
   "win_rate": 60.0,
@@ -23,9 +23,27 @@
       "avg_price": 183600,
       "cur_price": 183600,
       "ret_pct": 0.0
+    },
+    {
+      "code": "068270",
+      "name": "셀트리온",
+      "qty": 6,
+      "avg_price": 226500,
+      "cur_price": 226500,
+      "ret_pct": 0.0
     }
   ],
   "recent_trades": [
+    {
+      "time": "2026-12-15 23:02 KST",
+      "side": "BUY",
+      "code": "068270",
+      "name": "셀트리온",
+      "qty": 6,
+      "price": 226500,
+      "pnl": 0,
+      "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)"
+    },
     {
       "time": "2026-12-15 09:56 KST",
       "side": "SELL",
@@ -115,16 +133,6 @@
       "price": 98100,
       "pnl": 0,
       "reason": "균형 스윙 모드(혼조장) · 매수신호 (82점)"
-    },
-    {
-      "time": "2026-11-27 09:51 KST",
-      "side": "BUY",
-      "code": "011200",
-      "name": "HMM",
-      "qty": 56,
-      "price": 22150,
-      "pnl": 0,
-      "reason": "방어형 정찰 모드(약세장) · 매수신호 (78점)"
     }
   ]
 }

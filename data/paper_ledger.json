@@ -1,6 +1,6 @@
 {
   "initial_cash": 10000000.0,
-  "cash": 7139246.37,
+  "cash": 5780042.52,
   "positions": {
     "373220": {
       "code": "373220",
@@ -21,9 +21,29 @@
       "half_sold": false,
       "entry_date": "2026-12-14",
       "peak_ret_pct": 0.0
+    },
+    "068270": {
+      "code": "068270",
+      "name": "셀트리온",
+      "qty": 6,
+      "avg_price": 226500.0,
+      "cur_price": 226500.0,
+      "half_sold": false,
+      "entry_date": "2026-12-15",
+      "peak_ret_pct": 0.0
     }
   },
   "trades": [
+    {
+      "time": "2026-12-15 23:02 KST",
+      "side": "BUY",
+      "code": "068270",
+      "name": "셀트리온",
+      "qty": 6,
+      "price": 226500,
+      "pnl": 0,
+      "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)"
+    },
     {
       "time": "2026-12-15 09:56 KST",
       "side": "SELL",
@@ -138,15 +158,14 @@
   "wins": 3,
   "losses": 2,
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-15 09:56 KST",
+  "updated_kst": "2026-12-15 23:02 KST",
   "weekly_key": "2026-W51",
   "weekly_start_equity": 9984333.49,
-  "weekly_return_pct": -0.0,
+  "weekly_return_pct": -0.04,
   "weekly_circuit_breaker": false,
-  "bought_today_date": "2026-12-14",
+  "bought_today_date": "2026-12-15",
   "bought_today_codes": [
-    "196170",
-    "373220"
+    "068270"
   ],
   "daily_date": "2026-12-15",
   "daily_start_equity": 9983907.37,
