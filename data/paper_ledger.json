@@ -1,17 +1,7 @@
 {
   "initial_cash": 10000000.0,
-  "cash": 5163107.37,
+  "cash": 7139246.37,
   "positions": {
-    "000270": {
-      "code": "000270",
-      "name": "기아",
-      "qty": 20,
-      "avg_price": 98100.0,
-      "cur_price": 99000.0,
-      "half_sold": false,
-      "entry_date": "2026-11-30",
-      "peak_ret_pct": 2.45
-    },
     "373220": {
       "code": "373220",
       "name": "LG에너지솔루션",
@@ -34,6 +24,16 @@
     }
   },
   "trades": [
+    {
+      "time": "2026-12-15 09:56 KST",
+      "side": "SELL",
+      "code": "000270",
+      "name": "기아",
+      "qty": 20,
+      "price": 99000,
+      "pnl": 14139,
+      "reason": "정체 종목 자금 회전 (15일 보유 · +0.9%)"
+    },
     {
       "time": "2026-12-14 22:33 KST",
       "side": "BUY",
@@ -135,20 +135,20 @@
       "reason": "방어형 정찰 모드(약세장) · 매수신호 (84점)"
     }
   ],
-  "wins": 2,
+  "wins": 3,
   "losses": 2,
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-14 22:33 KST",
+  "updated_kst": "2026-12-15 09:56 KST",
   "weekly_key": "2026-W51",
   "weekly_start_equity": 9984333.49,
-  "weekly_return_pct": 0.0,
+  "weekly_return_pct": -0.0,
   "weekly_circuit_breaker": false,
   "bought_today_date": "2026-12-14",
   "bought_today_codes": [
     "196170",
     "373220"
   ],
-  "daily_date": "2026-12-14",
-  "daily_start_equity": 9984333.49,
+  "daily_date": "2026-12-15",
+  "daily_start_equity": 9983907.37,
   "daily_loss_blocked": false
 }

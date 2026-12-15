@@ -1,21 +1,13 @@
 {
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-14 22:33 KST",
+  "updated_kst": "2026-12-15 09:56 KST",
   "initial_cash": 10000000,
-  "cash": 5163107,
-  "total_equity": 9983907,
-  "total_return_pct": -0.16,
-  "closed_trades": 4,
-  "win_rate": 50.0,
+  "cash": 7139246,
+  "total_equity": 9980046,
+  "total_return_pct": -0.2,
+  "closed_trades": 5,
+  "win_rate": 60.0,
   "open_positions": [
-    {
-      "code": "000270",
-      "name": "기아",
-      "qty": 20,
-      "avg_price": 98100,
-      "cur_price": 99000,
-      "ret_pct": 0.92
-    },
     {
       "code": "373220",
       "name": "LG에너지솔루션",
@@ -34,6 +26,16 @@
     }
   ],
   "recent_trades": [
+    {
+      "time": "2026-12-15 09:56 KST",
+      "side": "SELL",
+      "code": "000270",
+      "name": "기아",
+      "qty": 20,
+      "price": 99000,
+      "pnl": 14139,
+      "reason": "정체 종목 자금 회전 (15일 보유 · +0.9%)"
+    },
     {
       "time": "2026-12-14 22:33 KST",
       "side": "BUY",
@@ -123,16 +125,6 @@
       "price": 22150,
       "pnl": 0,
       "reason": "방어형 정찰 모드(약세장) · 매수신호 (78점)"
-    },
-    {
-      "time": "2026-11-27 09:51 KST",
-      "side": "BUY",
-      "code": "302440",
-      "name": "SK바이오사이언스",
-      "qty": 31,
-      "price": 39500,
-      "pnl": 0,
-      "reason": "방어형 정찰 모드(약세장) · 매수신호 (84점)"
     }
   ]
 }
