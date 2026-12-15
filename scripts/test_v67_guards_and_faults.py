@@ -199,6 +199,57 @@ def test_10_walk_forward_train_test_split():
     assert res["slippage_pct"] == 0.3
 
 
+
+
+def test_11_exit_only_blocks_afternoon_buys():
+    """11. [v6.7 저회전] EXIT_ONLY=1 오후 점검 시 신규 매수 차단 및 보유 손절 매도 허용 검증."""
+    import os
+    with tempfile.TemporaryDirectory() as td:
+        td_p = pathlib.Path(td)
+        feed_p = td_p / "live_feed.json"
+        ledger_p = td_p / "paper_ledger.json"
+        summary_p = td_p / "paper_summary.json"
+        ledger_p.write_text(json.dumps({
+            "initial_cash": 10_000_000,
+            "cash": 8_000_000,
+            "positions": {
+                "000660": {"code": "000660", "name": "SK하이닉스", "qty": 10, "avg_price": 200000, "cur_price": 190000, "entry_date": "2026-12-10", "peak_ret_pct": 0.0, "half_sold": False}
+            },
+            "trades": [], "wins": 0, "losses": 0,
+        }), encoding="utf-8")
+        feed_p.write_text(json.dumps({
+            "encrypted": False,
+            "payload": {
+                "updated_kst": "2026-12-15 14:45 KST",
+                "market_regime": {"KR": {"regime": "강세장"}},
+                "watchlist": [
+                    {"market": "KR", "symbol": "005930.KS", "name": "삼성전자", "price_num": 60000, "sector": "반도체"},
+                    {"market": "KR", "symbol": "000660.KS", "name": "SK하이닉스", "price_num": 190000, "sector": "반도체"},
+                ],
+                "recommendations": [
+                    {"market": "KR", "symbol": "005930.KS", "name": "삼성전자", "status": "buy", "score": 90, "price_num": 60000, "ret_1d": 1.2, "trust_label": "우량", "sector": "반도체"},
+                ],
+            },
+        }), encoding="utf-8")
+
+        prev_env = {k: os.environ.get(k) for k in ("EXIT_ONLY", "FORCE_RUN_HOLIDAY", "KIS_PAPER_APP_KEY", "KIS_PAPER_APP_SECRET", "KIS_PAPER_ACCOUNT_NO")}
+        try:
+            os.environ["EXIT_ONLY"] = "1"
+            os.environ["FORCE_RUN_HOLIDAY"] = "1"
+            for k in ("KIS_PAPER_APP_KEY", "KIS_PAPER_APP_SECRET", "KIS_PAPER_ACCOUNT_NO"):
+                os.environ.pop(k, None)
+            kpt.run_paper_autotrader(feed_path=feed_p, ledger_path=ledger_p, summary_path=summary_p)
+            after = json.loads(ledger_p.read_text(encoding="utf-8"))
+            assert "000660" not in after["positions"], "손절(-5%) 매도는 EXIT_ONLY=1에서도 실행되어야 함"
+            assert "005930" not in after["positions"], "신규 매수는 EXIT_ONLY=1에서 차단되어야 함"
+        finally:
+            for k, v in prev_env.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+
 def run_all():
     tests = [
         test_1_approved_limits_and_atr_sizing,
@@ -211,6 +262,7 @@ def run_all():
         test_8_emergency_stop_policies,
         test_9_restart_recovery_idempotency,
         test_10_walk_forward_train_test_split,
+        test_11_exit_only_blocks_afternoon_buys,
     ]
     for fn in tests:
         fn()

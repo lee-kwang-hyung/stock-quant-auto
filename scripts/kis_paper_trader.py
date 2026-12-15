@@ -741,7 +741,10 @@ def run_paper_autotrader(
     if cb_active:
         print(f"[v6.4 서킷브레이커] 주간 수익률 {weekly_ret_pct:+.2f}% (기준 {WEEKLY_CIRCUIT_BREAKER_PCT}%) -> 이번 주 신규 매수 중단")
 
-    allow_new_buys = (not cb_active) and (not daily_blocked) and feed_fresh and (not em_policy.get("enabled", False))
+    exit_only_mode = os.environ.get("EXIT_ONLY", "").strip() == "1"
+    if exit_only_mode:
+        print("[v6.7 저회전 오후 점검] EXIT_ONLY=1 -> 손절·익절·트레일링 매도만 실행, 오후장 신규 매수 차단")
+    allow_new_buys = (not cb_active) and (not daily_blocked) and feed_fresh and (not em_policy.get("enabled", False)) and (not exit_only_mode)
     blocked_buy_codes = set(ledger.get("bought_today_codes") or []) if ledger.get("bought_today_date") == today_date else set()
 
     app_key = os.environ.get("KIS_PAPER_APP_KEY", "").strip()
