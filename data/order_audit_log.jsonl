@@ -1,3 +1,9 @@
 {"ts_kst": "2026-12-15 23:02 KST", "stage": "SIGNAL", "side": "BUY", "code": "068270", "name": "셀트리온", "qty": 6, "price": 226500.0, "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)", "detail": {"sim": true}}
 {"ts_kst": "2026-12-15 23:02 KST", "stage": "SUBMITTED", "side": "BUY", "code": "068270", "name": "셀트리온", "qty": 6, "price": 226500.0, "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)", "detail": {"sim": true}}
 {"ts_kst": "2026-12-15 23:02 KST", "stage": "FILLED", "side": "BUY", "code": "068270", "name": "셀트리온", "qty": 6, "price": 226500.0, "reason": "보수 스윙 모드(혼조장) · 매수신호 (77점)", "detail": {"filled_qty": 6, "sim": true}}
+{"ts_kst": "2026-12-16 20:48 KST", "stage": "SIGNAL", "side": "SELL", "code": "196170", "name": "알테오젠", "qty": 8, "price": 177100.0, "reason": "원금 방어 손절 (-3.5%)", "detail": {"sim": true}}
+{"ts_kst": "2026-12-16 20:48 KST", "stage": "SUBMITTED", "side": "SELL", "code": "196170", "name": "알테오젠", "qty": 8, "price": 177100.0, "reason": "원금 방어 손절 (-3.5%)", "detail": {"sim": true}}
+{"ts_kst": "2026-12-16 20:48 KST", "stage": "FILLED", "side": "SELL", "code": "196170", "name": "알테오젠", "qty": 8, "price": 177100.0, "reason": "원금 방어 손절 (-3.5%)", "detail": {"filled_qty": 8, "sim": true}}
+{"ts_kst": "2026-12-16 20:48 KST", "stage": "SIGNAL", "side": "SELL", "code": "068270", "name": "셀트리온", "qty": 6, "price": 212500.0, "reason": "원금 방어 손절 (-6.2%)", "detail": {"sim": true}}
+{"ts_kst": "2026-12-16 20:48 KST", "stage": "SUBMITTED", "side": "SELL", "code": "068270", "name": "셀트리온", "qty": 6, "price": 212500.0, "reason": "원금 방어 손절 (-6.2%)", "detail": {"sim": true}}
+{"ts_kst": "2026-12-16 20:48 KST", "stage": "FILLED", "side": "SELL", "code": "068270", "name": "셀트리온", "qty": 6, "price": 212500.0, "reason": "원금 방어 손절 (-6.2%)", "detail": {"filled_qty": 6, "sim": true}}

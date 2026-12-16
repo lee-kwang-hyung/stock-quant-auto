@@ -1,39 +1,39 @@
 {
   "initial_cash": 10000000.0,
-  "cash": 5780042.52,
+  "cash": 8466593.51,
   "positions": {
     "373220": {
       "code": "373220",
       "name": "LG에너지솔루션",
       "qty": 4,
       "avg_price": 343000.0,
-      "cur_price": 343000.0,
+      "cur_price": 357500.0,
       "half_sold": false,
       "entry_date": "2026-12-14",
-      "peak_ret_pct": 0.0
-    },
-    "196170": {
-      "code": "196170",
-      "name": "알테오젠",
-      "qty": 8,
-      "avg_price": 183600.0,
-      "cur_price": 183600.0,
-      "half_sold": false,
-      "entry_date": "2026-12-14",
-      "peak_ret_pct": 0.0
-    },
-    "068270": {
-      "code": "068270",
-      "name": "셀트리온",
-      "qty": 6,
-      "avg_price": 226500.0,
-      "cur_price": 226500.0,
-      "half_sold": false,
-      "entry_date": "2026-12-15",
-      "peak_ret_pct": 0.0
+      "peak_ret_pct": 4.23
     }
   },
   "trades": [
+    {
+      "time": "2026-12-16 20:48 KST",
+      "side": "SELL",
+      "code": "068270",
+      "name": "셀트리온",
+      "qty": 6,
+      "price": 212500,
+      "pnl": -86486,
+      "reason": "원금 방어 손절 (-6.2%)"
+    },
+    {
+      "time": "2026-12-16 20:48 KST",
+      "side": "SELL",
+      "code": "196170",
+      "name": "알테오젠",
+      "qty": 8,
+      "price": 177100,
+      "pnl": -54763,
+      "reason": "원금 방어 손절 (-3.5%)"
+    },
     {
       "time": "2026-12-15 23:02 KST",
       "side": "BUY",
@@ -156,18 +156,18 @@
     }
   ],
   "wins": 3,
-  "losses": 2,
+  "losses": 4,
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-15 23:02 KST",
+  "updated_kst": "2026-12-16 20:48 KST",
   "weekly_key": "2026-W51",
   "weekly_start_equity": 9984333.49,
-  "weekly_return_pct": -0.04,
+  "weekly_return_pct": -0.83,
   "weekly_circuit_breaker": false,
   "bought_today_date": "2026-12-15",
   "bought_today_codes": [
     "068270"
   ],
-  "daily_date": "2026-12-15",
-  "daily_start_equity": 9983907.37,
+  "daily_date": "2026-12-16",
+  "daily_start_equity": 9901842.52,
   "daily_loss_blocked": false
 }
