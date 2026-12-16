@@ -158,16 +158,16 @@
   "wins": 3,
   "losses": 4,
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-16 20:48 KST",
+  "updated_kst": "2026-12-17 01:20 KST",
   "weekly_key": "2026-W51",
   "weekly_start_equity": 9984333.49,
-  "weekly_return_pct": -0.83,
+  "weekly_return_pct": -0.88,
   "weekly_circuit_breaker": false,
   "bought_today_date": "2026-12-15",
   "bought_today_codes": [
     "068270"
   ],
-  "daily_date": "2026-12-16",
-  "daily_start_equity": 9901842.52,
+  "daily_date": "2026-12-17",
+  "daily_start_equity": 9896593.51,
   "daily_loss_blocked": false
 }
