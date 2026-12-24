@@ -1,10 +1,10 @@
 {
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-24 15:24 KST",
+  "updated_kst": "2026-12-24 21:49 KST",
   "initial_cash": 10000000,
   "cash": 8466594,
-  "total_equity": 9820594,
-  "total_return_pct": -1.79,
+  "total_equity": 9818594,
+  "total_return_pct": -1.81,
   "closed_trades": 7,
   "win_rate": 42.9,
   "open_positions": [
@@ -13,8 +13,8 @@
       "name": "LG에너지솔루션",
       "qty": 4,
       "avg_price": 343000,
-      "cur_price": 338500,
-      "ret_pct": -1.31
+      "cur_price": 338000,
+      "ret_pct": -1.46
     }
   ],
   "recent_trades": [
