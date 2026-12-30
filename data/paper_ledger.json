@@ -7,10 +7,10 @@
       "name": "LG에너지솔루션",
       "qty": 4,
       "avg_price": 343000.0,
-      "cur_price": 353500.0,
+      "cur_price": 365000.0,
       "half_sold": false,
       "entry_date": "2026-12-14",
-      "peak_ret_pct": 4.96
+      "peak_ret_pct": 6.41
     }
   },
   "trades": [
@@ -158,16 +158,16 @@
   "wins": 3,
   "losses": 4,
   "mode": "로컬 가상 시뮬레이터 v6.7 (1,000만 원 · 승인한도·ATR 사이징)",
-  "updated_kst": "2026-12-29 22:59 KST",
+  "updated_kst": "2026-12-30 15:50 KST",
   "weekly_key": "2026-W53",
   "weekly_start_equity": 9836593.51,
-  "weekly_return_pct": 0.45,
+  "weekly_return_pct": 0.91,
   "weekly_circuit_breaker": false,
   "bought_today_date": "2026-12-15",
   "bought_today_codes": [
     "068270"
   ],
-  "daily_date": "2026-12-29",
-  "daily_start_equity": 9880593.51,
+  "daily_date": "2026-12-30",
+  "daily_start_equity": 9926593.51,
   "daily_loss_blocked": false
 }
