@@ -1,4 +1,4 @@
-# v2.0 한국·미국 실전 매매 시나리오 & 급등 촉매 브리핑 (2026-12-29 KST)
+# v2.0 한국·미국 실전 매매 시나리오 & 급등 촉매 브리핑 (2026-12-30 KST)
 
 > 본 리포트는 변동성(ATR)·수급·공시 뉴스 기반 정량 참고 시나리오입니다. 분할 매수 및 손절 기준 준수 등 최종 투자 판단은 본인 책임 하에 진행하세요.
 
@@ -20,117 +20,113 @@
 - [[HIT알공] 페니트리움바이오, 고형암 임상 2a상 FDA 승인 - 히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE9XZHRNUWpoNTBLQWNWdm44WUEwTlRRNkR2eVNHQ2ZJZXlUaGNYZ3VNYXRNSjNkQWNkUmh5aGc0Y1pZS3JYbEJpd0xtUUVOenlBTE1vV1JQMVlackxoY3luRklTb1VjOXFncWVN?oc=5)
 
 ### 정부 정책 · 주도 테마 수혜
-- [태양광·방산·2차전지 정책 수혜로 코스피 코스닥 동반 급반등 - 머니터링](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWm1yNVUzd1BXbXN6UEVSRzJ0OXFwZmxQWU9EN1ZjZ3hFSHBORmxac2N6WnY5dGVveWxEeEFtOWdhRXV0dEJuWmpFYlBJUTBKMUxiS0xTMlh0MUo4UmtfM3hoTFlGbVB3UzJLS1ZTNVdSeTBtMkxCZkJXSm1pVTg5TWJ5LTZsdmZ2el81TEt4d2c1N21BdDBXV0d3?oc=5)
-- [엔비디아발 'AI 조정' 잦아드나…코스피·코스닥, 급등 마감(종합) - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veUI5eUJaOWYzLTV3UlR6TkVxbXVTZzJuV2N3cXN4VXBjMkVsUTFJRmZZZnY0Q1BmdW5mWS1OY0kzd0IzRHAzeEhoREpzQ2o1SlZDNE9PdHhweFHSAWBBVV95cUxNcFlWOFJMSkpDWWJ5aTV1SFpHYVU4aDlUOTl1VGZFR0VscHdBZVhSb1V3X2hTVjBGLTlFc1RWUmJ2V25Jc0VabWplT3hHNHlKMTJvckVTbGxMZDE4RVlnQWg?oc=5)
 - [[시황발자국] 12월 14일(월) 마감시황 : 코스피 5,131(+1.32%)·코스닥 734(+3.71%) 동반 반등! 바이오·보안·AI NPU 주도 내일 대응 전략 - 네이버 프리미엄콘텐츠](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZk5sWUw1LTFpUmN5ZzBGemVORG5RNjRNc2hncEcteTY0LW5GU3NTcnJrMTlEMXJnZmpqQ3pWb1NGcmlwaDlxWmNHclR5UzlWNWFUT2NDOWFZbnp5VFVNWDhGdF9aLTFMckplVm9GTkpmMmZqWkJtbjJpWmUwQUh6MUZmeFVhQUV4?oc=5)
+- [태양광·방산·2차전지 정책 수혜로 코스피 코스닥 동반 급반등 - 머니터링](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWm1yNVUzd1BXbXN6UEVSRzJ0OXFwZmxQWU9EN1ZjZ3hFSHBORmxac2N6WnY5dGVveWxEeEFtOWdhRXV0dEJuWmpFYlBJUTBKMUxiS0xTMlh0MUo4UmtfM3hoTFlGbVB3UzJLS1ZTNVdSeTBtMkxCZkJXSm1pVTg5TWJ5LTZsdmZ2el81TEt4d2c1N21BdDBXV0d3?oc=5)
+- ['AI 전력 수혜주' 데스틴파워, 코스닥 입성 첫날 150% 넘게 급등 - 뉴시스](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMYW5jdWNJQ3pTRFVLMzlGS3d6emgyTEE2dnZoVXBDdVMwV1REZG1YQWZVb3ppcE1CVGFGT1lmWFBSakZJN0Q1TVBnRDM0Zzd4VU4xTE9fTDZ6WDUtZ0hPY9IBeEFVX3lxTFB6bWFLNUdIWEpEUW0zQmZUSFQwZHpNZUFGM0dXd3VhbG9yOEdOandLRzluWFdpVFM0aXl2MVJObGx5ZWNpVnZQQTRyUnRJa1RNXy1iOWRXbjNSdC1LZTNMb3FHX1ExRlR5T3RqeGlib2p3bWo0eVJFSw?oc=5)
 
 ### 미국 증시 핵심 급등 촉매
 - [Tempus AI Surges on Earnings Beat, But Can the Rally Last? - TradingView](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmozT0lFU3BTWkIxS2FiNzc5V29RS25BR0ZuWFFqbEJmNVdCRmJqOTg0dmN5UkgzY3dVNG5TUVZpVklzZ3ExdlpEbVUteThfalhUV0wtamEyM0ZLUGJWeGJxU1QxbE1vaU9pek5rZjY0dHdKbmFWc2lXTVBaOHZPOHdVbkFFZm9rMElTS0t1WXotZE52MFV6MVhSWnZBWGhPWFZMb2VSaElPdjZBYkFobHRlWlpKY2Nv?oc=5)
 - [Hewlett Packard Enterprise: Surging Revenue Backlog, Massive AI Catalyst, 11.4x P/E - Seeking Alpha](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnEyWW9GU2ZHLW5iNlQ0Vk1tTHl3SWFxTFlrWTZJRGxZanhiQmhaWWJaMDFVeEZBeVBDT2x0UG13UnFKRjhmbC1VZUgtTlQzc1RpUUM2YVJuWi1admw1R0l3a3MxRjZOY3BfbDdRQ0sxMm9QMzFCUVhkVWZvU1R4UDU5T0ZkN1hoN0dNRWlDQzNrOU0tRmF5Y3dINTZ3Y0RwNlUzLXBFQ1l3ZEc5ME5HU2d0UjBXOEk1?oc=5)
-- [3 Biotech Stocks That Actually Pay Dividends and Keep Raising Them - 24/7 Wall St.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2dPcEZDMkVDdnFjX3hRN09ES1kyUFhEdnlxZHVEczF6d2h5M2tPWW55MjViSE9lQllSZ283Y0puVjJycFF0XzVhTWRsUnpuYWVndi03NkRkbm5WbERaWGs4NFJFN1o1cVFTd3ZnWUpCLW5rNmkxaFUwTEc4UkY2cHBzaGl3U3V0RVZYYTZSWXdjVGYwR2N0TURhMGtzR055WXNNX1BiSjAtaThxNDlB?oc=5)
+- [Today’s top U.S. stock movers: Fermi, NIQ and others surge on AI and biotech catalysts - Investing.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNGduVjFqQkNBQmlFTm52bHpUUHRKOUNrXy1XSXJQcERXS2NSMG5XSmtESjY5a2FIb3dKRk5SVUVZYzd1UUdaMXVVa2ZuR1czcjNnVDNYN3Qya05WU2RVanE3N1d4a2JLa01FODRqRm5RaHlycHh0bHY0SVctOEgybkNwV0d4aXpWWkNTZmtBcWt3MVBvbS1ZOVlrZ0p4d08wMTNtRE03cHJhNklXb1h3T2pBWGRRR1JFLW1ReWtfaHhqX29pdDdzUVlCb1FIVEMzTzEta04yVG9sbFE?oc=5)
 
 ## 2. 한국 전 종목 급등 초입 포착 (+3~15% · 거래대금 50억+ · 실전 가격 시나리오)
 
 | 종목 | 종가 | 등락률 | 거래대금 | 진입 참고 구간 | 손절 기준가 | 1차 목표가 | 2차 목표가 | 손익비 | 관련 촉매 뉴스 |
 | :--- | ---: | ---: | ---: | :--- | :--- | :--- | :--- | :---: | :--- |
-| **삼성SDI** (`006400`) | 467,000원 | +11.06% | 4022억 | 459,995원 ~ 469,335원 | 439,214원 (-5.9%) | 517,016원 (+10.7%) | 550,360원 (+17.9%) | 1 : 1.8 ~ 3.0 | [삼성SDI 주가 전망, 11% 급등 이유! 중국이 배터리를 덜 만든다](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNnhzckNFRW1XTXRWbFNfeml1SGR1QXdiWjJzX1d2emFDTU9ZaHgzMXlTQUxNTzZHU05xSXBXQmkycjJvcmtYUlozSjdqTG5SNGx1UzJqQU8wVUdHWmtfMldtWmo4S2ItX080cXRFb1VOYzcxTDIxVkZlVS1SNDE0b3p3NA?oc=5) |
-| **KH바텍** (`060720`) | 20,900원 | +11.59% | 2646억 | 20,586원 ~ 21,004원 | 19,656원 (-5.9%) | 23,138원 (+10.7%) | 24,631원 (+17.8%) | 1 : 1.8 ~ 3.0 | [KH바텍 주가, 급등세... 무슨 회사길래? - 금강일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE9vLUwxY3pIWEFCM1FtWV9fSUtlTTFwRVhxLUUxVWljWGVteVMwaG9CbEt5bDBweG1pWmVjS1hNbl9WamhJSkxaUlFJZERnZ0RobnppNW9fa0tDYVo4ODJkb1B0VG9YYXdPbUE?oc=5) |
-| **다비오** (`0012G0`) | 16,460원 | +11.59% | 1552억 | 16,213원 ~ 16,542원 | 15,481원 (-5.9%) | 18,223원 (+10.7%) | 19,398원 (+17.9%) | 1 : 1.8 ~ 3.0 | [다비오 주가, 급등세... 무슨 회사길래? - 금강일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE01RGdNeW12Um9xTEd0U05NeWFMdVo3SW5fMVljVFhQVXd6c1FkRFR0SWFmZVgtWERyQ0pKY2VqaWJUTmNwb3EtTllCREw2dDA3R2l1T2M1WVdXZmNBQmg0MmVLc1hSNHQ3MFE?oc=5) |
-| **한화시스템** (`272210`) | 79,100원 | +12.84% | 1096억 | 77,914원 ~ 79,495원 | 74,394원 (-5.9%) | 87,572원 (+10.7%) | 93,219원 (+17.8%) | 1 : 1.8 ~ 3.0 | [한화시스템 주가 14% 급등…국방 AI 개발·6295억 수주, 필리조](https://news.google.com/rss/articles/CBMickFVX3lxTE9jY2FzUHVhTlVDb3FRMXJpUVZNUm9OVTA1QWdwZncxUVY3aFpGUlFHSU9uN3U0NGhQWktnS1B6NXBHbm9iQ0h5SGR4Z2JGNHo2NUN4ZzZWb0I3Y0VieGJaLWlUTFcwNVNTTTRxLWpHTzF6Zw?oc=5) |
-| **SK이터닉스** (`475150`) | 37,400원 | +13.51% | 686억 | 36,839원 ~ 37,587원 | 35,175원 (-6.0%) | 41,406원 (+10.7%) | 44,076원 (+17.9%) | 1 : 1.8 ~ 3.0 | [[특징주] SK이터닉스, AI 데이터센터 전력 인프라·신재생에너지 훈](https://news.google.com/rss/articles/CBMibEFVX3lxTE90WTBtOGZtaXAxMFJVekdxYzVXQjJDVm52THF3alFLemVqUzhOVnljZkUxa3p3eXpiclR5TzBoTkowbEVpTTdHTFNGWjJVUHVWQkRMT1I1QmhiS2xoeVlkUmhYbHdwSDBJbVpReg?oc=5) |
-| **보로노이** (`310210`) | 235,000원 | +11.64% | 607억 | 231,475원 ~ 236,175원 | 221,018원 (-5.9%) | 260,168원 (+10.7%) | 276,948원 (+17.9%) | 1 : 1.8 ~ 3.0 | [[마감분석] 보로노이, 11%대 급등하며 23만4500원 마감 - 재](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3Q0lmZm5NdHd0ZnhkSDdtRWlUdFUxLUxoYjRtaF9xUm9WNDRGdDJhakZWRWtlXzMtVWhlUlBOMF9MMDlVWllDdEd4UQ?oc=5) |
-| **메지온** (`140410`) | 81,900원 | +14.23% | 577억 | 80,672원 ~ 82,309원 | 77,027원 (-5.9%) | 90,671원 (+10.7%) | 96,519원 (+17.9%) | 1 : 1.8 ~ 3.0 | [메지온 주가 13% 급등…53억 특허권 매각에 환기종목 해제 기대, ](https://news.google.com/rss/articles/CBMickFVX3lxTE9uai1JdHdqNi1MTGZZa0xuTXZwblIwcUlzSkRlQ3JNRlAxUzVlSWE4Vm9ZcDZsMTI5OXZYX3RhZG5YN0ZSWGRnaG5HbmpUbzZ5TkF4bW5nckpwa0NQdXdaY0xRVWZJLWlPMDQ3RnpNWHNsUQ?oc=5) |
-| **에이엘로봇** (`471800`) | 30,300원 | +13.06% | 507억 | 29,846원 ~ 30,451원 | 28,497원 (-5.9%) | 33,545원 (+10.7%) | 35,709원 (+17.8%) | 1 : 1.8 ~ 3.0 | [에이엘로봇, 투자경고종목 추가 상승 시 매매거래정지 예고 - 톱스타뉴](https://news.google.com/rss/articles/CBMickFVX3lxTE5LZEZRcE5CY1FwbVpoeXNqV2dETTNJWS1EbGJyVVgtV0luWm9oNE1SeVNvNTBOTThBdm5aMURIQWRNeXU1Mm1EVmxEcGg2Y0o4MzFueWh1RmFDUVBXT0ROcmh3ZW1PX0FHYk9uaGVvdG90UQ?oc=5) |
-| **에스투더블유** (`488280`) | 16,870원 | +11.72% | 420억 | 16,617원 ~ 16,954원 | 15,866원 (-5.9%) | 18,677원 (+10.7%) | 19,881원 (+17.8%) | 1 : 1.8 ~ 3.0 | [에스투더블유 주가, 급등세... 왜? - 금강일보](https://news.google.com/rss/articles/CBMiakFVX3lxTE5XRlN2eFVXNXVtb2JGSldmVjhpWTBSel91RS1wek04bmd3dnVNcDZLWlNybmRYS1VEUDZEMkxCOHZpa2VQVU54aWRHWG5tMVhyYW80TElRZzZyanZtbmxJSjZuS0FiMWV3RkE?oc=5) |
-| **현우산업** (`092300`) | 3,715원 | +12.58% | 305억 | 3,659원 ~ 3,734원 | 3,494원 (-5.9%) | 4,113원 (+10.7%) | 4,378원 (+17.9%) | 1 : 1.8 ~ 3.0 | [[공시 Pick] 현우산업, 상반기 당기순익 366% ↑... 3분기](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iUEl1cVJFZXp3S2lkSGVfb2RaVXE0cmlSVk1sTFE2QjFjSHk0Qmgta3BfdWhHQmJEZS0tRVZJT0FfQmxmNzNOckxwTlJZcXNjVTl4U3pZVG5tTWM?oc=5) |
-| **엘앤에프** (`066970`) | 72,900원 | +8.97% | 262억 | 71,806원 ~ 73,264원 | 68,562원 (-5.9%) | 80,708원 (+10.7%) | 85,913원 (+17.9%) | 1 : 1.8 ~ 3.0 | [“엘앤에프, 실적 부진 불가피…목표주가↓”-증권플러스 - 증권플러스](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qLUU0MUdsNjJyVGpQNjVmSUgtX3doRFd5V19wZF9aQlNLU0lJdUVSQXNobDBWSmppdm5GQld5V2taTlExSkEwbk1nWks5VlpWS2dmNk9SWQ?oc=5) |
-| **씨에스윈드** (`112610`) | 47,750원 | +10.40% | 247억 | 47,034원 ~ 47,989원 | 44,909원 (-5.9%) | 52,864원 (+10.7%) | 56,273원 (+17.9%) | 1 : 1.8 ~ 3.0 | [씽크풀 : [실적속보]씨에스윈드, 올해 3Q 매출액 6775억(+13](https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1UzlFTXBwY0tFWWVENTV3VWFMdmNOb1RhTHdZaU0yOC11alZYRVd6UVUxOW00TFFaTHd1Q0xNTlJCbVpQa2dycmEza19iVE9uVjU3RlVpNTFuODBGYmx3YVpWRTYzUjh6?oc=5) |
+| **지니언스** (`263860`) | 84,700원 | +9.29% | 3124억 | 83,430원 ~ 85,123원 | 79,660원 (-5.9%) | 93,771원 (+10.7%) | 99,819원 (+17.8%) | 1 : 1.8 ~ 3.0 | [AI 해킹 공포에 보안株 불붙었다…지니언스 17%대 급등 - 핀포인트](https://news.google.com/rss/articles/CBMic0FVX3lxTFBtWGNuZ1FJLWFCQldlMUJtWkdOUDRiSXg4blYwZ25JNmN2SDFDMEpsOC05U0o5U3FQdkxxbHdBM0lMVXk0THAwVUNnNVNJNVpsMDFJazZuMTczNGREemg5cVEydW1NVGVRVWtKNGFBYXdYckE?oc=5) |
+| **데스틴파워** (`273940`) | 12,050원 | +10.65% | 1832억 | 11,869원 ~ 12,110원 | 11,333원 (-5.9%) | 13,341원 (+10.7%) | 14,201원 (+17.9%) | 1 : 1.8 ~ 3.0 | [데스틴파워 주가 27% 급등…미국 AI 데이터센터 수혜, 내년 생산능](https://news.google.com/rss/articles/CBMickFVX3lxTE1PS0N3WjR6bGgtYW9vX3ZBZFNCbjRXTVhaMG9aTUdkTDNldUE5eEVVMXlmcjVTT29XblljLWxqN0pHcDBaMGJ6LThFUnFGTXBXUEo1bmNWYV8teTltLW4ydXR3Rm1PNEstbUZ3LWh0S3ZJUQ?oc=5) |
+| **다비오** (`0012G0`) | 18,880원 | +14.63% | 1598억 | 18,597원 ~ 18,974원 | 17,757원 (-5.9%) | 20,902원 (+10.7%) | 22,250원 (+17.9%) | 1 : 1.8 ~ 3.0 | [[특징주] 다비오, 코스닥 신규 상장일 180% 급등(종합) - 연합](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pS1MwaUg5dEVnSEtmZEhmVzh5VDh6NmlRVHlWZjFsbnBhbEJ5VHdXMWRlLTM1cV9Ncy1tdGF5Qktra3VmUW45MzVhVm5XZDhMSVgtM2FzQk4yZXPSAWBBVV95cUxNNTV4eEFMWEhRRUNpaUhEWDN0T2txMlB2Z3ZsRUNYSExRZDhIbG94bjdBUmVJcHo0ZmlrT2xza3kzanM1M1h4RzJUSEE4UHh5ZzhlWlZfeUxtMG05UlZ2N3M?oc=5) |
+| **미래에셋벤처투자** (`100790`) | 27,300원 | +11.66% | 1387억 | 26,890원 ~ 27,436원 | 25,676원 (-5.9%) | 30,224원 (+10.7%) | 32,173원 (+17.8%) | 1 : 1.8 ~ 3.0 | [컬리 흑자 전환에 투자사 주가 폭발…미래에셋벤처투자 13% 급등 - ](https://news.google.com/rss/articles/CBMic0FVX3lxTFAtMFNZVVRxWEViajZkbUtNM1hYZ3YxamdndDFwdWpQQjA3QlJGdGt6ZThQSWNsYWRTekRoOXFOWEVCRlROSHZVS0F1WGtpckZ6V2VYZUhrVXFRMVFGbnk2TTNkTkpmU1g0Mk80VmhyOUZrbGs?oc=5) |
+| **삼성바이오로직스** (`207940`) | 1,540,000원 | +4.98% | 619억 | 1,516,900원 ~ 1,547,700원 | 1,448,370원 (-5.9%) | 1,704,934원 (+10.7%) | 1,814,890원 (+17.9%) | 1 : 1.8 ~ 3.0 | [체면 구긴 제약바이오 시총 탑5…올해 유일한 승자는 셀트리온 - KB](https://news.google.com/rss/articles/CBMickFVX3lxTE1UeFN1VHZGSk4xWUhiMW9vTVdvSlRnX1F4ZmFqa0NteEo4X2N0R3hHRk9sWXNCWlBkSVRTUUl1bWxMUnliVUhPYWhFV2NoekNFemxsVzdPUW04eVY3X21xRlJDY2VDc1NpOExoSEU3UGFIZw?oc=5) |
+| **삼성에피스홀딩스** (`0126Z0`) | 478,500원 | +5.40% | 524억 | 471,322원 ~ 480,892원 | 450,029원 (-5.9%) | 529,747원 (+10.7%) | 563,912원 (+17.9%) | 1 : 1.8 ~ 3.0 | [美 규제 완화 … 훈풍 올라탄 삼성에피스 - 매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCRXN5d0p2LURaTFpSMVpMUWQ2alRnR0d6RjJ1eURQb21zWXdzelN4MmszMV9idm1ldC0tVS0xanc2dGxEY3lEZ1BpX0lrR3JsZ3c?oc=5) |
+| **삼천당제약** (`000250`) | 260,000원 | +11.59% | 503억 | 256,100원 ~ 261,300원 | 244,530원 (-5.9%) | 287,846원 (+10.7%) | 306,410원 (+17.9%) | 1 : 1.8 ~ 3.0 | [400억 확보한 삼천당제약, ‘아일리아’ 개발 날개 다나 - 히트뉴스](https://news.google.com/rss/articles/CBMia0FVX3lxTE1yaVVVUzVvRElSWHBmU3pSM3ZpUExSczluSnhJNHlLdnc1TjhDa0FudHN5clhlYUtrb3psNVZPUTc3TVR0Y1piTTI3SXlVaEp2YWRsRTlWNGpfVm9QZWxxeHRNdmVhUTZIbFhv?oc=5) |
+| **하이브** (`352820`) | 188,700원 | +7.16% | 348억 | 185,870원 ~ 189,643원 | 177,472원 (-5.9%) | 208,910원 (+10.7%) | 222,383원 (+17.8%) | 1 : 1.8 ~ 3.0 | [[특징주] BTS 日콘서트 소식…하이브 주가 7% 급등 - 뉴스드림](https://news.google.com/rss/articles/CBMiakFVX3lxTFAtbnQ2cjdULWotNllGODdlcVZGYWUydERmMW5UWVJBdUh4bVRHdHJrWWtxVUgwcXhSQWY5VnR0bThYUTZENW52MHdpSnh0X3FXNUg4VVlmS2RrOHo1LWcxNW5faGdwTDJhRkHSAW5BVV95cUxOOXVCYV9YZXdyM0hoM2hMMHFSSVhEN2g0eW5OVDRQb2xtSGMwZjlPYnZTS0ZUSmEwZmlnRTV0bWU5bkhkeFNncVhrUGZCRFRuVUNaZ2RNeWlkWDV4REw0Mlh1azBLTFNZSF9BSFA0dw?oc=5) |
+| **포스코인터내셔널** (`047050`) | 57,500원 | +4.74% | 318억 | 56,638원 ~ 57,787원 | 54,079원 (-5.9%) | 63,658원 (+10.7%) | 67,764원 (+17.9%) | 1 : 1.8 ~ 3.0 | [배당성향 50%에 ROE 13% 전망…포스코인터내셔널의 달라진 체력 ](https://news.google.com/rss/articles/CBMic0FVX3lxTE9SbmlCbU9aaWt0eXFfSW5pRkRqT2QzZm92Nm1aVWhxSXc1RjI2czJJaERmbFBWOWRmSm1DTTlTeElRalU2bEhPRi12Y3NYRFpPYnNQS3ZMeUxWN2pGZHNTU2JWZ21HRUpiMW1nZk5DOWtrLTjSAXdBVV95cUxNQlhaRUJxMVRpc20zRFl5eUpTNUpfMERMMzhQMERsOEtGUkN3X2w4aFZpRlEzZUxiTWttalJqVWxwRzlWYUdVMHM3ZDQ3LWd0dkFOb1kyYzZGRC1PaVJKVWo5VjZONVI5Tk52c3JQb1RBVlgyUm9LVQ?oc=5) |
+| **JYP Ent.** (`035900`) | 52,900원 | +8.85% | 249억 | 52,106원 ~ 53,164원 | 49,752원 (-6.0%) | 58,566원 (+10.7%) | 62,343원 (+17.9%) | 1 : 1.8 ~ 3.0 | [JYP Ent. 9%대 상승, 엔터주 시장 관심 집중 - 재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsckdwMndiNTNMMVRpbXBIOGZDX1BqVFRmbmtXV3ktWkoweUd1TUpEWnByR2NQZ3VVR1dvNlhvREZpUDZXcmMzUUZJdw?oc=5) |
+| **코나아이** (`052400`) | 34,700원 | +10.86% | 186억 | 34,180원 ~ 34,873원 | 32,635원 (-5.9%) | 38,416원 (+10.7%) | 40,894원 (+17.9%) | 1 : 1.8 ~ 3.0 | [대신증권 "코나아이, 실적 둔화에도 성장·고배당이 주가 지지" - 연](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nSS0zT09xRTVRcmg3R21UemZ0TnVpNmJYYXkwdGRpYmphR01tUmk3cHA2M2I2dk9pR295emF0WVB5dzJyMkluc2RWWXpBMVp0WmlrcE5qWUY1eUnSAWBBVV95cUxQUExuUU95amFfbHRNQmh0TEd3eENLeE5fOXVNY3NhTUw2MkZ1eTh4LWEtSjdZSllMOWVfTWl2Q2M2a3RBeUNxNWJKTXNqU0ltaC1JblNjRTJMSmtnVmsxbDE?oc=5) |
+| **지씨지놈** (`340450`) | 14,930원 | +10.02% | 183억 | 14,706원 ~ 15,005원 | 14,042원 (-6.0%) | 16,529원 (+10.7%) | 17,595원 (+17.9%) | 1 : 1.8 ~ 3.0 | [씽크풀 : [실적속보]지씨지놈, 올해 3Q 매출액 89.4억(+1.2](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhSTVOSUJHZHg1MVJ3aHRMSFpwUHQtc3FMNzdTSzVOX21fMktBTFhqbm9nZlZaNUtWdnZtQTBJdTJraHRLaFlVNEJqazlUMllUX2Zsa0NTTjNZTDQzUGpoMU5YU05OYmRW?oc=5) |
 
 ## 3. 당일 상한가 · 초급등(+22~30%) 소형주 원인 정리 (추격 매수 주의 · 테마 파악용)
 
 | 종목 | 종가 | 등락률 | 거래대금 | 급등 원인 뉴스 / 공시 |
 | :--- | ---: | ---: | ---: | :--- |
-| **제논** (`0158J0`) | 38,600원 | **+29.97%** | 5920억 | [[특징주] 제논, 이틀 연속 상한가… 공모가 대비 383% 급등 - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjNxRVZtVU5qT01tdkxja2lLeHRjcXpzek5JWmZCYjJkZ3FCbWU4dExlWmhWQXZMRUQxVHg3UkVpd2R0Nm5lNWI3WlkybVJrOXNVQWtOWEJaTHpSOExWNEhmTjZrbmM0bnJGVFdkUl9mUkVaWTZJNjBsSDY4RXoyXzNwMlg4cGps0gGcAUFVX3lxTE16MTJNU3liVWRrUUtSaWxwSS1YS1cxRjNqSjNiaE10VEd6MGhGUTlUd09rVFBXZmttM3FsR2RPVVlBSXh5aG9ubFk5czlaMElITVhJaUc5QTFseW1od2M3X0V2VWJOSFZwUXlCQURiRlZYSkFRQWMzNzhtY1B2MTdSd0EwNm50OHNkUFRRX3A4a2FVNVlXNW9ZQXl0Sg?oc=5) |
-| **서진시스템** (`178320`) | 35,150원 | **+29.94%** | 2358억 | [[특징주] 서진시스템, 내년 영업익 4배 증가 전망에 12%대 급등 - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0pyMGxCMVdxNGxJYVdjRUYycndzUk8xOHhkcXVNZlc1Q2puWkY1amlYRjRhUzFOUTNnRzIzazZZaEFJSmdoTFBMVTMxcUJNWWVwejJNeFU0U0ZQRk94ay1nMmdGYWVwMHZobS1uMENGeHhsMFloc3o2M1Q5MTVvS29aYzJnUXRS0gGcAUFVX3lxTE0wWHg2VVlwdFVjbWVRWmdZaWxOMklqbjZDTGQzaXpZVlhaWU1rZW5CYVNwdjBiY3F2QWJjQzR0ZzRDaTlwWHhXaXgtblpKS1owQ0dDZ2xrdHBNb1BJT2V5RmJZaHRtMVFDZ01hdl9aT0dldkNlbExqV09DZjM1YXotdXNrbTZlQUVNMGJ6VUk1SUpUWmV5NDZYVmtoSg?oc=5) |
-| **HD현대에너지솔루션** (`322000`) | 110,700원 | **+28.72%** | 1309억 | [[오후시황] 태양광株 급등에 코스닥 2% 넘게 상승…HD현대에너지솔루션 26%↑ - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pcWFjeTZOMkhSSUh0WFpLWUI0VmY1QXAwQ19LblItNFRDNDZrenI1T2x3Y1V4U0tHR3dEQmdyd3ZjV3FUcS13U1JxZUphN21TcmZNcDQ2TVNoZw?oc=5) |
-| **소마젠** (`950200`) | 6,730원 | **+28.68%** | 285억 | [소마젠, 투자경고종목 주가 급등 시 매매거래정지 예고 - 톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE43VE45N0NYRmtCb3Nva2NIa3hyZmUzZ243dFlvYVBZSy01UENVZldRY2pvRzd2TDB0OHY5TjNiZVVXaHVZZy1hTHQxOUdmeXh0ZlJId2xXWUtjV25VY1RXTE85N0dHUlBheWhfNjY0Qnd5QQ?oc=5) |
-| **인터엑스** (`480200`) | 15,000원 | **+27.23%** | 2958억 | [인터엑스 주가 22% 급등…삼성전자·SK하이닉스·마이크론 AI 검사 승인 의미는 - 톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTFBhSFhjVmhMT0V0V0s5aXpPVnpNZkd1ZjVHc09URVpuN2tmTmpEbmtQTDZGOXg4T1dBNEdCOVVrRGR3WTR2ZmJvMTFfM2I2cjNDWEZNeGU1SGJKSGd6aGV5VmNYUDZXQkZpQVNsdGxtZGdKUQ?oc=5) |
-| **데스틴파워** (`273940`) | 11,000원 | **+25.14%** | 2337억 | [[특징주] 데스틴파워, AI 데이터센터 전력 인프라 투자 기대 확산에 장중 21% 넘게 올라 - 와이드경제](https://news.google.com/rss/articles/CBMibEFVX3lxTE95bElIYjNvUTlIbnRZVkZSeUI0ejhld3pNSS1jRndjU05kNndDaS0yakdNSlg2c0wwVkhHRnA0ZnRHNlpQajBFaXYzbVdlVzVRVjhRQndoNUwtNmFtNEItc0xXR1R6UHdFSGQzbg?oc=5) |
-| **알멕** (`354320`) | 69,900원 | **+24.60%** | 414억 | [알멕 주가 11% 급등...스페이스X 밸류체인 부각 덕분 - CNews](https://news.google.com/rss/articles/CBMid0FVX3lxTFBMTUhLMUVmSWFobXMtd3o3bEVfMnhwdVBERENHMDE3bFg1WFhyVkI0VVBQNjVEYkU1a04tRU9HTEQ0V2o4YWRZc0lSUVpUYWtoOTdKcWpvZWVkTEJkR1F4aWhnWEREcHE0R0dmaF85dll5NWI3RDRz?oc=5) |
-| **스피어** (`347700`) | 31,550원 | **+23.24%** | 1356억 | [스피어 주가 21% 급등…우주항공주 강세 속 특수합금 수주와 현금흐름 주목 - 톱스타뉴스](https://news.google.com/rss/articles/CBMickFVX3lxTE1DRmNHeTM2Z2dtdTRVZDBMZENLcFFWREplMUFHY0VUOS1SSlhzUnJQYWlWem5td3Y0Zjg4Z2xLdVlVZHk1Z01KZzhpem5Sb1JEbWxhU3RQdGNjc01GMjZrSkdmc1NmMGNNdkM1T3N1MTdzQQ?oc=5) |
+| **뷰노** (`338220`) | 10,380원 | **+29.91%** | 101억 | [제약·바이오주, JP모건 헬스케어 콘퍼런스 앞두고 강세…뷰노, 상한가 - 매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rZDVhRlp4RW9CdVJTYWlCQmVBa1ItNWxPeTVNZDgzYURNTjRxckhRWllTbW4zazEwQjFXMTBTMlhSdkhsVjR4YzNneVp5enAtNUE?oc=5) |
+| **제논** (`0158J0`) | 50,100원 | **+29.79%** | 1052억 | [[특징주] 제논, 코스닥 상장 후 4거래일 연속 급등…공모가 대비 526% ↑ - Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWJTZUdmT0M2YV9KNU50YnVfbFcwV09NdTM4R3JWdzd1QzhHU2ZrcnJ6OFBPT1RoeWRCNkdMYkxnbDdLVHgwaklaWEtjUUM4MEoyYmZGWDMtdk1pam9VXzJLdlpWVjE4Q3E3Vks1djg5cjcwaF8wSjczNjR4QV9IVk1ZRW9kVTRX0gGcAUFVX3lxTE5WUkZKU3RHajRKdFBSc0hxZUs2OTdIMndmRWZZY1BuQ0V2UWZWQmp6MEI0NkxYdVpoLTB4eGI0TExmZjNSTlBZM1A2NHZxVnI1OF9VdG9HLUttZG1UTURlVllNS1lvZEZiZ1dOQ0tiSHBWVVpNUkRZem1JRkdwX2FFNFNGY1Yzcy04dE9qYl9IMzFONHhWdDM2YXBYRg?oc=5) |
+| **소마젠** (`950200`) | 8,660원 | **+28.68%** | 207억 | [[특징주] 소마젠, 모더나 암백신·AI 신약개발 수혜 부각⋯3거래일간 107% 급등 - 브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTS1fLXNlUnJrMW5IYnJ2UjZHckVndlN1dVdfckstVVNtVFBxeFNnam9EUHJxczdKS1l0RkZRWXdTSDl5M1BtaFVDeWQ3OU05SUxENGs1Zm5odw?oc=5) |
+| **강원에너지** (`114190`) | 10,220원 | **+26.64%** | 376억 | [[특징주] 강원에너지 장중 26%대 급등 1만선 돌파 - 재경일보](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWYmdZWEhNYkdoRjJZTXZ2eVBUVzVERGlIeEdMWmdGU1BkeEk1ZnZTRmRzU0JUZlM2YTduU0k5UWhNWlVTNmNTdWZsQQ?oc=5) |
+| **모니터랩** (`434480`) | 4,380원 | **+26.04%** | 111억 | [특징주, 모니터랩-정보보안 테마 상승세에 9.64% ↑ - 매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fbzlxT095T25VTkQ3UWtMOVplUjB4QmU1dTh3UlFqSFBLTXJFbmVBQkUzemhpVS10YjRESXQ5eTRYY294UE9mcmQ1dkJfdFJVbWc?oc=5) |
 
 ## 4. 한국 핵심 관심 종목 실전 가격 시나리오
 
 | 순위 | 종목 | 점수(등급) | 종가(일간) | 진입 참고 구간 | 손절 기준가 | 1차 목표가 | 2차 목표가 | 핵심 근거 |
 | :---: | :--- | :---: | ---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **LS ELECTRIC** (`010120.KS`) | **94점** (매수 관심) | 160,900원 (+6.4%) | 158,486원 ~ 161,704원 | 149,821원 (-6.9%) | 180,841원 (+12.4%) | 194,136원 (+20.7%) | 중기 상승 정배열 / MACD 상승 가속 |
-| 2 | **삼천당제약** (`000250.KQ`) | **86점** (매수 관심) | 233,000원 (+21.2%) | 229,505원 ~ 234,165원 | 214,360원 (-8.0%) | 266,552원 (+14.4%) | 288,920원 (+24.0%) | 중기 상승 정배열 / MACD 상승 가속 / 양봉 수급 급증(2.6배) / 횡보장 약추세(ADX 19) |
-| 3 | **삼성바이오로직스** (`207940.KS`) | **84점** (매수 관심) | 1,465,000원 (+0.2%) | 1,443,025원 ~ 1,472,325원 | 1,372,964원 (-6.3%) | 1,630,664원 (+11.3%) | 1,741,107원 (+18.8%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 18) |
-| 4 | **두산에너빌리티** (`034020.KS`) | **84점** (매수 관심) | 55,900원 (+6.3%) | 55,062원 ~ 56,179원 | 51,850원 (-7.2%) | 63,190원 (+13.0%) | 68,050원 (+21.7%) | 20일선 상회 / MACD 상승 가속 |
-| 5 | **알테오젠** (`196170.KQ`) | **78점** (매수 관심) | 189,100원 (+9.2%) | 186,264원 ~ 190,045원 | 175,434원 (-7.2%) | 213,699원 (+13.0%) | 230,098원 (+21.7%) | 20일선 상회 / MACD 상승 가속 / 양봉 수급 급증(1.6배) / 횡보장 약추세(ADX 18) |
-| 6 | **한화에어로스페이스** (`012450.KS`) | **76점** (매수 관심) | 776,000원 (+3.5%) | 764,360원 ~ 779,880원 | 717,179원 (-7.6%) | 881,879원 (+13.6%) | 952,464원 (+22.7%) | 20일선 상회 / MACD 상승 가속 |
-| 7 | **한화솔루션** (`009830.KS`) | **76점** (매수 관심) | 27,350원 (+20.5%) | 26,940원 ~ 27,487원 | 25,448원 (-7.0%) | 30,773원 (+12.5%) | 33,055원 (+20.9%) | 20일선 상회 / MACD 상승 가속 / 양봉 수급 급증(5.4배) / 횡보장 약추세(ADX 12) |
-| 8 | **LG에너지솔루션** (`373220.KS`) | **74점** (매수 관심) | 352,500원 (+3.7%) | 347,212원 ~ 354,262원 | 330,268원 (-6.3%) | 392,518원 (+11.4%) | 419,196원 (+18.9%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 17) |
-| 9 | **현대모비스** (`012330.KS`) | **74점** (매수 관심) | 461,000원 (+3.8%) | 454,085원 ~ 463,305원 | 425,750원 (-7.6%) | 524,450원 (+13.8%) | 566,750원 (+22.9%) | 중기 상승 정배열 |
-| 10 | **에코프로비엠** (`247540.KQ`) | **74점** (매수 관심) | 104,800원 (+9.7%) | 103,228원 ~ 105,324원 | 96,416원 (-8.0%) | 119,891원 (+14.4%) | 129,952원 (+24.0%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 8) |
-| 11 | **셀트리온** (`068270.KS`) | **71점** (매수 관심) | 224,000원 (+2.0%) | 220,640원 ~ 225,120원 | 212,268원 (-5.2%) | 245,118원 (+9.4%) | 259,196원 (+15.7%) | 중기 상승 정배열 / 횡보장 약추세(ADX 15) |
-| 12 | **삼성SDI** (`006400.KS`) | **71점** (매수 관심) | 467,000원 (+11.7%) | 459,995원 ~ 469,335원 | 429,640원 (-8.0%) | 534,248원 (+14.4%) | 579,080원 (+24.0%) | 20일선 상회 / 양봉 수급 급증(1.8배) / 횡보장 약추세(ADX 11) |
-| 13 | **서울전자통신** (`027040.KQ`) | **68점** (관찰) | 2,740원 (+7.0%) | 2,699원 ~ 2,754원 | 2,521원 (-8.0%) | 3,135원 (+14.4%) | 3,398원 (+24.0%) | 중기 상승 정배열 |
-| 14 | **카카오** (`035720.KS`) | **68점** (관찰) | 31,150원 (+1.6%) | 30,683원 ~ 31,306원 | 29,259원 (-6.1%) | 34,554원 (+10.9%) | 36,823원 (+18.2%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 11) |
-| 15 | **SK아이이테크놀로지** (`361610.KS`) | **68점** (관찰) | 11,290원 (+4.7%) | 11,121원 ~ 11,346원 | 10,598원 (-6.1%) | 12,536원 (+11.0%) | 13,366원 (+18.4%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 13) |
-| 16 | **KODEX 200** (`069500.KS`) | **68점** (관찰) | 81,115원 (+3.1%) | 79,898원 ~ 81,521원 | 77,088원 (-5.0%) | 88,363원 (+8.9%) | 93,195원 (+14.9%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 10) |
-| 17 | **신한지주** (`055550.KS`) | **68점** (관찰) | 87,500원 (+1.4%) | 86,188원 ~ 87,937원 | 82,496원 (-5.7%) | 96,506원 (+10.3%) | 102,511원 (+17.2%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 17) |
-| 18 | **삼성물산** (`028260.KS`) | **66점** (관찰) | 310,500원 (+0.3%) | 305,842원 ~ 312,052원 | 290,036원 (-6.6%) | 347,336원 (+11.9%) | 371,893원 (+19.8%) | 중기 상승 정배열 / 횡보장 약추세(ADX 16) |
-| 19 | **LG전자** (`066570.KS`) | **64점** (관찰) | 170,300원 (+0.9%) | 167,746원 ~ 171,151원 | 157,486원 (-7.5%) | 193,366원 (+13.5%) | 208,743원 (+22.6%) | 중기 상승 정배열 / 윗꼬리 매물 저항(64%) |
-| 20 | **레인보우로보틱스** (`277810.KQ`) | **63점** (관찰) | 542,000원 (+1.1%) | 533,870원 ~ 544,710원 | 507,870원 (-6.3%) | 603,434원 (+11.3%) | 644,390원 (+18.9%) | 중립 흐름 |
-| 21 | **HD현대중공업** (`329180.KS`) | **62점** (관찰) | 281,000원 (+4.1%) | 276,785원 ~ 282,405원 | 263,375원 (-6.3%) | 312,725원 (+11.3%) | 333,875원 (+18.8%) | 20일선 상회 / 횡보장 약추세(ADX 18) |
-| 22 | **삼성화재** (`000810.KS`) | **62점** (관찰) | 602,000원 (-0.3%) | 592,970원 ~ 605,010원 | 566,750원 (-5.9%) | 665,450원 (+10.5%) | 707,750원 (+17.6%) | 20일선 상회 / 횡보장 약추세(ADX 17) |
-| 23 | **LG씨엔에스** (`064400.KS`) | **62점** (관찰) | 103,200원 (-0.9%) | 101,652원 ~ 103,716원 | 94,944원 (-8.0%) | 118,061원 (+14.4%) | 127,968원 (+24.0%) | 중기 상승 정배열 / 윗꼬리 매물 저항(67%) |
-| 24 | **에코프로** (`086520.KQ`) | **61점** (관찰) | 73,000원 (+7.5%) | 71,905원 ~ 73,365원 | 67,905원 (-7.0%) | 82,170원 (+12.6%) | 88,284원 (+20.9%) | 20일선 상회 / 횡보장 약추세(ADX 11) |
-| 25 | **HMM** (`011200.KS`) | **58점** (관찰) | 23,600원 (+0.0%) | 23,246원 ~ 23,718원 | 22,427원 (-5.0%) | 25,712원 (+8.9%) | 27,120원 (+14.9%) | 중기 상승 정배열 / 횡보장 약추세(ADX 15) |
-| 26 | **기아** (`000270.KS`) | **56점** (관찰) | 108,700원 (+0.4%) | 107,070원 ~ 109,243원 | 102,646원 (-5.6%) | 119,596원 (+10.0%) | 126,861원 (+16.7%) | 중기 상승 정배열 / 윗꼬리 매물 저항(69%) |
-| 27 | **삼성에스디에스** (`018260.KS`) | **56점** (관찰) | 295,500원 (-1.2%) | 291,068원 ~ 296,977원 | 271,860원 (-8.0%) | 338,052원 (+14.4%) | 366,420원 (+24.0%) | 중기 상승 정배열 / 윗꼬리 매물 저항(63%) |
-| 28 | **현대차** (`005380.KS`) | **54점** (관찰) | 315,500원 (+2.6%) | 310,768원 ~ 317,077원 | 290,260원 (-8.0%) | 360,932원 (+14.4%) | 391,220원 (+24.0%) | 20일선 상회 / 윗꼬리 매물 저항(89%) |
-| 29 | **삼성생명** (`032830.KS`) | **54점** (관찰) | 273,500원 (-0.4%) | 269,398원 ~ 274,867원 | 252,286원 (-7.8%) | 311,686원 (+14.0%) | 337,143원 (+23.3%) | 중기 상승 정배열 / 윗꼬리 매물 저항(64%) / 횡보장 약추세(ADX 13) |
-| 30 | **카카오뱅크** (`323410.KS`) | **53점** (관찰) | 21,800원 (+0.0%) | 21,473원 ~ 21,909원 | 20,755원 (-4.8%) | 23,680원 (+8.6%) | 24,934원 (+14.4%) | 횡보장 약추세(ADX 18) |
-| 31 | **SK바이오사이언스** (`302440.KS`) | **53점** (관찰) | 37,500원 (+1.1%) | 36,938원 ~ 37,687원 | 36,135원 (-3.6%) | 39,957원 (+6.6%) | 41,595원 (+10.9%) | 횡보장 약추세(ADX 14) |
-| 32 | **녹십자** (`006280.KS`) | **45점** (관찰) | 123,200원 (+0.7%) | 121,352원 ~ 123,816원 | 118,604원 (-3.7%) | 131,474원 (+6.7%) | 136,989원 (+11.2%) | 하락 역배열 주의 / MACD 상승 가속 / 횡보장 약추세(ADX 15) |
-| 33 | **KB금융** (`105560.KS`) | **45점** (관찰) | 144,700원 (+0.6%) | 142,530원 ~ 145,423원 | 137,329원 (-5.1%) | 157,969원 (+9.2%) | 166,814원 (+15.3%) | 하락 역배열 주의 / MACD 상승 가속 / 횡보장 약추세(ADX 16) |
-| 34 | **하나금융지주** (`086790.KS`) | **45점** (관찰) | 114,500원 (+1.5%) | 112,782원 ~ 115,072원 | 107,664원 (-6.0%) | 126,804원 (+10.7%) | 135,007원 (+17.9%) | 하락 역배열 주의 / MACD 상승 가속 / 횡보장 약추세(ADX 19) |
-| 35 | **SK** (`034730.KS`) | **41점** (주의) | 525,000원 (+4.4%) | 517,125원 ~ 527,625원 | 497,970원 (-5.1%) | 573,654원 (+9.3%) | 606,090원 (+15.4%) | 윗꼬리 매물 저항(60%) / 횡보장 약추세(ADX 13) |
-| 36 | **주성엔지니어링** (`036930.KQ`) | **38점** (주의) | 140,200원 (+3.3%) | 138,097원 ~ 140,901원 | 133,155원 (-5.0%) | 152,881원 (+9.0%) | 161,335원 (+15.1%) | 하락 역배열 주의 / 횡보장 약추세(ADX 16) |
-| 37 | **삼성전자** (`005930.KS`) | **33점** (주의) | 180,400원 (+0.7%) | 177,694원 ~ 181,302원 | 170,093원 (-5.7%) | 198,953원 (+10.3%) | 211,321원 (+17.1%) | 하락 역배열 주의 / 횡보장 약추세(ADX 9) |
-| 38 | **SK스퀘어** (`402340.KS`) | **33점** (주의) | 708,000원 (+3.5%) | 697,380원 ~ 711,540원 | 651,360원 (-8.0%) | 809,952원 (+14.4%) | 877,920원 (+24.0%) | 하락 역배열 주의 / MACD 상승 가속 / 윗꼬리 매물 저항(61%) / 횡보장 약추세(ADX 11) |
-| 39 | **NAVER** (`035420.KS`) | **33점** (주의) | 157,400원 (+2.2%) | 155,039원 ~ 158,187원 | 149,557원 (-5.0%) | 171,517원 (+9.0%) | 180,929원 (+14.9%) | 하락 역배열 주의 / MACD 상승 가속 / 윗꼬리 매물 저항(52%) / 횡보장 약추세(ADX 15) |
-| 40 | **삼성전기** (`009150.KS`) | **21점** (주의) | 919,000원 (+2.2%) | 905,215원 ~ 923,595원 | 859,320원 (-6.5%) | 1,026,424원 (+11.7%) | 1,098,040원 (+19.5%) | 하락 역배열 주의 / 윗꼬리 매물 저항(57%) / 횡보장 약추세(ADX 11) |
-| 41 | **SK하이닉스** (`000660.KS`) | **13점** (주의) | 1,156,000원 (+3.3%) | 1,138,660원 ~ 1,161,780원 | 1,089,990원 (-5.7%) | 1,274,818원 (+10.3%) | 1,354,030원 (+17.1%) | 하락 역배열 주의 / 윗꼬리 매물 저항(84%) / 횡보장 약추세(ADX 10) |
+| 1 | **에코프로비엠** (`247540.KQ`) | **86점** (매수 관심) | 112,400원 (+7.2%) | 110,714원 ~ 112,962원 | 103,454원 (-8.0%) | 128,504원 (+14.3%) | 139,239원 (+23.9%) | 중기 상승 정배열 / MACD 상승 가속 / 양봉 수급 급증(1.5배) / 횡보장 약추세(ADX 10) |
+| 2 | **HMM** (`011200.KS`) | **84점** (매수 관심) | 24,650원 (+4.5%) | 24,280원 ~ 24,773원 | 23,471원 (-4.8%) | 26,771원 (+8.6%) | 28,186원 (+14.3%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 15) |
+| 3 | **LS ELECTRIC** (`010120.KS`) | **82점** (매수 관심) | 156,550원 (-2.7%) | 154,202원 ~ 157,333원 | 145,761원 (-6.9%) | 175,971원 (+12.4%) | 188,918원 (+20.7%) | 중기 상승 정배열 |
+| 4 | **서울전자통신** (`027040.KQ`) | **81점** (매수 관심) | 2,840원 (+3.6%) | 2,797원 ~ 2,854원 | 2,613원 (-8.0%) | 3,249원 (+14.4%) | 3,522원 (+24.0%) | 중기 상승 정배열 |
+| 5 | **레인보우로보틱스** (`277810.KQ`) | **81점** (매수 관심) | 552,000원 (+1.9%) | 543,720원 ~ 554,760원 | 507,870원 (-8.0%) | 631,434원 (+14.4%) | 684,390원 (+24.0%) | 중기 상승 정배열 |
+| 6 | **삼천당제약** (`000250.KQ`) | **81점** (매수 관심) | 261,000원 (+12.0%) | 257,085원 ~ 262,305원 | 240,120원 (-8.0%) | 298,584원 (+14.4%) | 323,640원 (+24.0%) | 중기 상승 정배열 / RSI 과열(74.8) / MACD 상승 가속 / 양봉 수급 급증(1.6배) |
+| 7 | **에코프로** (`086520.KQ`) | **78점** (매수 관심) | 77,800원 (+6.6%) | 76,633원 ~ 78,189원 | 72,448원 (-6.9%) | 87,433원 (+12.4%) | 93,855원 (+20.6%) | 20일선 상회 / MACD 상승 가속 / 양봉 수급 급증(1.6배) / 횡보장 약추세(ADX 11) |
+| 8 | **셀트리온** (`068270.KS`) | **76점** (매수 관심) | 227,500원 (+1.6%) | 224,088원 ~ 228,637원 | 215,982원 (-5.1%) | 248,232원 (+9.1%) | 262,054원 (+15.2%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 16) |
+| 9 | **삼성바이오로직스** (`207940.KS`) | **76점** (매수 관심) | 1,539,500원 (+5.1%) | 1,516,408원 ~ 1,547,197원 | 1,449,821원 (-5.8%) | 1,700,921원 (+10.5%) | 1,808,536원 (+17.5%) | 중기 상승 정배열 / MACD 상승 가속 / 횡보장 약추세(ADX 19) |
+| 10 | **LG전자** (`066570.KS`) | **76점** (매수 관심) | 169,400원 (-0.5%) | 166,859원 ~ 170,247원 | 156,746원 (-7.5%) | 192,176원 (+13.4%) | 207,361원 (+22.4%) | 중기 상승 정배열 |
+| 11 | **카카오** (`035720.KS`) | **74점** (매수 관심) | 32,050원 (+2.9%) | 31,569원 ~ 32,210원 | 30,100원 (-6.1%) | 35,560원 (+11.0%) | 37,900원 (+18.3%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 12) |
+| 12 | **현대모비스** (`012330.KS`) | **74점** (매수 관심) | 464,000원 (+0.7%) | 457,040원 ~ 466,320원 | 432,607원 (-6.8%) | 520,507원 (+12.2%) | 558,179원 (+20.3%) | 중기 상승 정배열 |
+| 13 | **신한지주** (`055550.KS`) | **74점** (매수 관심) | 86,700원 (-0.9%) | 85,400원 ~ 87,133원 | 81,793원 (-5.7%) | 95,533원 (+10.2%) | 101,421원 (+17.0%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 16) |
+| 14 | **알테오젠** (`196170.KQ`) | **74점** (매수 관심) | 189,400원 (+0.2%) | 186,559원 ~ 190,347원 | 176,012원 (-7.1%) | 213,498원 (+12.7%) | 229,562원 (+21.2%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 17) |
+| 15 | **두산에너빌리티** (`034020.KS`) | **72점** (매수 관심) | 55,500원 (-0.7%) | 54,668원 ~ 55,777원 | 51,600원 (-7.0%) | 62,520원 (+12.6%) | 67,200원 (+21.1%) | 20일선 상회 |
+| 16 | **카카오뱅크** (`323410.KS`) | **71점** (매수 관심) | 22,275원 (+2.2%) | 21,941원 ~ 22,386원 | 21,220원 (-4.7%) | 24,175원 (+8.5%) | 25,441원 (+14.2%) | 중기 상승 정배열 / 횡보장 약추세(ADX 17) |
+| 17 | **SK바이오사이언스** (`302440.KS`) | **71점** (매수 관심) | 39,150원 (+4.4%) | 38,563원 ~ 39,346원 | 37,270원 (-4.8%) | 42,535원 (+8.6%) | 44,791원 (+14.4%) | 중기 상승 정배열 / 횡보장 약추세(ADX 15) |
+| 18 | **녹십자** (`006280.KS`) | **68점** (관찰) | 124,900원 (+1.4%) | 123,026원 ~ 125,524원 | 120,057원 (-3.9%) | 133,617원 (+7.0%) | 139,429원 (+11.6%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 14) |
+| 19 | **SK아이이테크놀로지** (`361610.KS`) | **68점** (관찰) | 11,620원 (+2.9%) | 11,446원 ~ 11,678원 | 10,904원 (-6.2%) | 12,908원 (+11.1%) | 13,767원 (+18.5%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 13) |
+| 20 | **기아** (`000270.KS`) | **68점** (관찰) | 109,400원 (+0.6%) | 107,759원 ~ 109,947원 | 103,679원 (-5.2%) | 119,699원 (+9.4%) | 126,564원 (+15.7%) | 중기 상승 정배열 |
+| 21 | **NAVER** (`035420.KS`) | **68점** (관찰) | 158,900원 (+0.9%) | 156,516원 ~ 159,694원 | 151,004원 (-5.0%) | 173,114원 (+8.9%) | 182,589원 (+14.9%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 15) |
+| 22 | **LG에너지솔루션** (`373220.KS`) | **66점** (관찰) | 365,000원 (+3.5%) | 359,525원 ~ 366,825원 | 342,821원 (-6.1%) | 404,921원 (+10.9%) | 431,536원 (+18.2%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 17) |
+| 23 | **현대차** (`005380.KS`) | **64점** (관찰) | 318,000원 (+0.8%) | 313,230원 ~ 319,590원 | 293,679원 (-7.6%) | 361,779원 (+13.8%) | 390,964원 (+22.9%) | 20일선 상회 |
+| 24 | **HD현대중공업** (`329180.KS`) | **62점** (관찰) | 284,000원 (+1.1%) | 279,740원 ~ 285,420원 | 266,964원 (-6.0%) | 314,664원 (+10.8%) | 335,107원 (+18.0%) | 20일선 상회 / 횡보장 약추세(ADX 18) |
+| 25 | **삼성화재** (`000810.KS`) | **62점** (관찰) | 603,000원 (+0.2%) | 593,955원 ~ 606,015원 | 567,964원 (-5.8%) | 666,064원 (+10.5%) | 708,107원 (+17.4%) | 20일선 상회 / 횡보장 약추세(ADX 17) |
+| 26 | **LG씨엔에스** (`064400.KS`) | **62점** (관찰) | 105,000원 (+1.7%) | 103,425원 ~ 105,525원 | 96,600원 (-8.0%) | 120,120원 (+14.4%) | 130,200원 (+24.0%) | 중기 상승 정배열 / 윗꼬리 매물 저항(79%) |
+| 27 | **한화에어로스페이스** (`012450.KS`) | **60점** (관찰) | 758,000원 (-2.3%) | 746,630원 ~ 761,790원 | 697,360원 (-8.0%) | 867,152원 (+14.4%) | 939,920원 (+24.0%) | 20일선 상회 / 윗꼬리 매물 저항(62%) |
+| 28 | **삼성에스디에스** (`018260.KS`) | **56점** (관찰) | 296,500원 (+0.3%) | 292,052원 ~ 297,982원 | 272,780원 (-8.0%) | 339,196원 (+14.4%) | 367,660원 (+24.0%) | 중기 상승 정배열 / 윗꼬리 매물 저항(95%) |
+| 29 | **SK** (`034730.KS`) | **53점** (관찰) | 518,000원 (-1.3%) | 510,230원 ~ 520,590원 | 497,970원 (-3.9%) | 554,054원 (+7.0%) | 578,090원 (+11.6%) | 횡보장 약추세(ADX 13) |
+| 30 | **삼성SDI** (`006400.KS`) | **49점** (관찰) | 466,500원 (-0.1%) | 459,502원 ~ 468,832원 | 429,830원 (-7.9%) | 532,505원 (+14.1%) | 576,509원 (+23.6%) | 20일선 상회 / 윗꼬리 매물 저항(64%) / 횡보장 약추세(ADX 11) |
+| 31 | **삼성생명** (`032830.KS`) | **48점** (관찰) | 266,500원 (-2.6%) | 262,502원 ~ 267,832원 | 245,180원 (-8.0%) | 304,876원 (+14.4%) | 330,460원 (+24.0%) | 횡보장 약추세(ADX 12) |
+| 32 | **KB금융** (`105560.KS`) | **45점** (관찰) | 143,300원 (-1.0%) | 141,150원 ~ 144,016원 | 136,046원 (-5.1%) | 156,356원 (+9.1%) | 165,061원 (+15.2%) | 하락 역배열 주의 / MACD 상승 가속 / 횡보장 약추세(ADX 16) |
+| 33 | **하나금융지주** (`086790.KS`) | **45점** (관찰) | 114,300원 (-0.2%) | 112,586원 ~ 114,871원 | 107,529원 (-5.9%) | 126,489원 (+10.7%) | 134,614원 (+17.8%) | 하락 역배열 주의 / MACD 상승 가속 / 횡보장 약추세(ADX 18) |
+| 34 | **삼성물산** (`028260.KS`) | **36점** (주의) | 295,500원 (-4.8%) | 291,068원 ~ 296,977원 | 274,393원 (-7.1%) | 333,493원 (+12.9%) | 358,821원 (+21.4%) | 윗꼬리 매물 저항(54%) / 횡보장 약추세(ADX 15) |
+| 35 | **KODEX 200** (`069500.KS`) | **33점** (주의) | 79,360원 (-2.2%) | 78,170원 ~ 79,757원 | 75,306원 (-5.1%) | 86,656원 (+9.2%) | 91,521원 (+15.3%) | 하락 역배열 주의 / 횡보장 약추세(ADX 10) |
+| 36 | **삼성전자** (`005930.KS`) | **33점** (주의) | 175,700원 (-2.6%) | 173,064원 ~ 176,578원 | 165,382원 (-5.9%) | 194,272원 (+10.6%) | 206,654원 (+17.6%) | 하락 역배열 주의 / 횡보장 약추세(ADX 9) |
+| 37 | **SK하이닉스** (`000660.KS`) | **25점** (주의) | 1,114,000원 (-3.6%) | 1,097,290원 ~ 1,119,570원 | 1,075,010원 (-3.5%) | 1,184,182원 (+6.3%) | 1,230,970원 (+10.5%) | 하락 역배열 주의 / 횡보장 약추세(ADX 11) |
+| 38 | **주성엔지니어링** (`036930.KQ`) | **25점** (주의) | 138,400원 (-1.3%) | 136,324원 ~ 139,092원 | 133,155원 (-3.8%) | 147,841원 (+6.8%) | 154,135원 (+11.4%) | 하락 역배열 주의 / 횡보장 약추세(ADX 16) |
+| 39 | **SK스퀘어** (`402340.KS`) | **13점** (주의) | 674,000원 (-4.8%) | 663,890원 ~ 677,370원 | 636,570원 (-5.6%) | 741,374원 (+10.0%) | 786,290원 (+16.7%) | 하락 역배열 주의 / 윗꼬리 매물 저항(76%) / 횡보장 약추세(ADX 11) |
+| 40 | **삼성전기** (`009150.KS`) | **13점** (주의) | 879,000원 (-4.3%) | 865,815원 ~ 883,395원 | 848,235원 (-3.5%) | 934,377원 (+6.3%) | 971,295원 (+10.5%) | 하락 역배열 주의 / 윗꼬리 매물 저항(82%) / 횡보장 약추세(ADX 12) |
 
 ## 5. 미국 핵심 관심 종목 실전 가격 시나리오
 
 | 순위 | 종목 | 점수(등급) | 종가(일간) | 진입 참고 구간 | 손절 기준가 | 1차 목표가 | 2차 목표가 | 핵심 근거 |
 | :---: | :--- | :---: | ---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Berkshire Hathaway** (`BRK-B`) | **86점** (매수 관심) | $589.19 (+0.2%) | $580.35 ~ $592.14 | $568.57 (-3.5%) | $626.31 (+6.3%) | $651.05 (+10.5%) | 중기 상승 정배열 / MACD 상승 가속 |
-| 2 | **Visa** (`V`) | **86점** (매수 관심) | $447.08 (-0.1%) | $440.37 ~ $449.32 | $431.43 (-3.5%) | $475.25 (+6.3%) | $494.02 (+10.5%) | 중기 상승 정배열 / MACD 상승 가속 |
-| 3 | **NVIDIA** (`NVDA`) | **84점** (매수 관심) | $141.85 (+0.0%) | $139.72 ~ $142.56 | $132.09 (-6.9%) | $159.42 (+12.4%) | $171.13 (+20.6%) | 20일선 상회 / MACD 상승 가속 |
-| 4 | **Microsoft** (`MSFT`) | **84점** (매수 관심) | $463.73 (-0.6%) | $456.77 ~ $466.05 | $444.08 (-4.2%) | $499.11 (+7.6%) | $522.69 (+12.7%) | 20일선 상회 / MACD 상승 가속 |
-| 5 | **S&P 500 ETF** (`SPY`) | **84점** (매수 관심) | $738.58 (-0.2%) | $727.50 ~ $742.27 | $712.73 (-3.5%) | $785.11 (+6.3%) | $816.13 (+10.5%) | 20일선 상회 / MACD 상승 가속 |
-| 6 | **JPMorgan Chase** (`JPM`) | **78점** (매수 관심) | $311.42 (-0.0%) | $306.75 ~ $312.98 | $300.52 (-3.5%) | $331.04 (+6.3%) | $344.12 (+10.5%) | 20일선 상회 / MACD 상승 가속 |
-| 7 | **Apple** (`AAPL`) | **74점** (매수 관심) | $343.76 (-0.6%) | $338.60 ~ $345.48 | $331.73 (-3.5%) | $365.42 (+6.3%) | $379.85 (+10.5%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 15) |
-| 8 | **Broadcom** (`AVGO`) | **74점** (매수 관심) | $404.12 (+1.4%) | $398.06 ~ $406.14 | $378.68 (-6.3%) | $449.91 (+11.3%) | $480.44 (+18.9%) | 중기 상승 정배열 |
-| 9 | **Netflix** (`NFLX`) | **72점** (매수 관심) | $64.60 (-1.5%) | $63.63 ~ $64.92 | $61.73 (-4.4%) | $69.76 (+8.0%) | $73.19 (+13.3%) | 20일선 상회 |
-| 10 | **Meta** (`META`) | **68점** (관찰) | $729.11 (-1.1%) | $718.17 ~ $732.76 | $694.94 (-4.7%) | $790.61 (+8.4%) | $831.61 (+14.1%) | 중기 상승 정배열 |
-| 11 | **Palantir** (`PLTR`) | **68점** (관찰) | $206.82 (-0.6%) | $203.72 ~ $207.85 | $195.32 (-5.6%) | $227.53 (+10.0%) | $241.33 (+16.7%) | 중기 상승 정배열 |
-| 12 | **SCHD 배당 ETF** (`SCHD`) | **68점** (관찰) | $34.93 (+0.3%) | $34.41 ~ $35.10 | $33.71 (-3.5%) | $37.13 (+6.3%) | $38.60 (+10.5%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 18) |
-| 13 | **Tesla** (`TSLA`) | **66점** (관찰) | $385.83 (-1.9%) | $380.04 ~ $387.76 | $364.22 (-5.6%) | $424.73 (+10.1%) | $450.66 (+16.8%) | 중기 상승 정배열 / 횡보장 약추세(ADX 12) |
-| 14 | **Amazon** (`AMZN`) | **64점** (관찰) | $274.04 (-0.1%) | $269.93 ~ $275.41 | $264.45 (-3.5%) | $291.30 (+6.3%) | $302.81 (+10.5%) | 중기 상승 정배열 / 횡보장 약추세(ADX 12) |
-| 15 | **Costco** (`COST`) | **63점** (관찰) | $1,053.08 (+0.1%) | $1,037.28 ~ $1,058.35 | $1,016.22 (-3.5%) | $1,119.42 (+6.3%) | $1,163.65 (+10.5%) | 중립 흐름 |
-| 16 | **Nasdaq 100 ETF** (`QQQ`) | **62점** (관찰) | $678.67 (-0.3%) | $668.49 ~ $682.06 | $654.92 (-3.5%) | $721.43 (+6.3%) | $749.93 (+10.5%) | 20일선 상회 / 횡보장 약추세(ADX 19) |
-| 17 | **Qualcomm** (`QCOM`) | **62점** (관찰) | $164.41 (-0.3%) | $161.94 ~ $165.23 | $154.24 (-6.2%) | $182.71 (+11.1%) | $194.92 (+18.6%) | 20일선 상회 / 횡보장 약추세(ADX 11) |
-| 18 | **Salesforce** (`CRM`) | **61점** (관찰) | $156.03 (-0.4%) | $153.69 ~ $156.81 | $150.57 (-3.5%) | $165.86 (+6.3%) | $172.41 (+10.5%) | 하락 역배열 주의 / RSI 과매도(26.5) / MACD 상승 가속 |
-| 19 | **Alphabet** (`GOOGL`) | **56점** (관찰) | $290.16 (-0.9%) | $285.81 ~ $291.61 | $278.08 (-4.2%) | $311.90 (+7.5%) | $326.39 (+12.5%) | 20일선 상회 / 횡보장 약추세(ADX 15) |
-| 20 | **AMD** (`AMD`) | **56점** (관찰) | $484.13 (+0.6%) | $476.87 ~ $486.55 | $445.40 (-8.0%) | $553.84 (+14.4%) | $600.32 (+24.0%) | 20일선 상회 / 횡보장 약추세(ADX 15) |
-| 21 | **Oracle** (`ORCL`) | **56점** (관찰) | $117.71 (-1.9%) | $115.94 ~ $118.30 | $109.31 (-7.1%) | $132.82 (+12.8%) | $142.90 (+21.4%) | 20일선 상회 / 횡보장 약추세(ADX 19) |
-| 22 | **Eli Lilly** (`LLY`) | **53점** (관찰) | $1,346.24 (-0.3%) | $1,326.05 ~ $1,352.97 | $1,299.12 (-3.5%) | $1,431.05 (+6.3%) | $1,487.60 (+10.5%) | 횡보장 약추세(ADX 19) |
-| 23 | **TSMC** (`TSM`) | **33점** (주의) | $348.03 (-0.0%) | $342.81 ~ $349.77 | $329.52 (-5.3%) | $381.36 (+9.6%) | $403.57 (+16.0%) | 하락 역배열 주의 / 횡보장 약추세(ADX 18) |
-| 24 | **Micron** (`MU`) | **33점** (주의) | $746.26 (-1.8%) | $735.07 ~ $749.99 | $718.07 (-3.8%) | $797.01 (+6.8%) | $830.84 (+11.3%) | 하락 역배열 주의 / 횡보장 약추세(ADX 16) |
+| 1 | **Berkshire Hathaway** (`BRK-B`) | **86점** (매수 관심) | $590.88 (+0.3%) | $582.02 ~ $593.83 | $570.20 (-3.5%) | $628.11 (+6.3%) | $652.92 (+10.5%) | 중기 상승 정배열 / MACD 상승 가속 |
+| 2 | **Visa** (`V`) | **86점** (매수 관심) | $446.89 (-0.0%) | $440.19 ~ $449.12 | $431.25 (-3.5%) | $475.04 (+6.3%) | $493.81 (+10.5%) | 중기 상승 정배열 / MACD 상승 가속 |
+| 3 | **JPMorgan Chase** (`JPM`) | **84점** (매수 관심) | $311.19 (-0.1%) | $306.52 ~ $312.75 | $300.30 (-3.5%) | $330.79 (+6.3%) | $343.86 (+10.5%) | 20일선 상회 / MACD 상승 가속 |
+| 4 | **Apple** (`AAPL`) | **74점** (매수 관심) | $343.40 (-0.1%) | $338.25 ~ $345.12 | $331.38 (-3.5%) | $365.03 (+6.3%) | $379.46 (+10.5%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 14) |
+| 5 | **Broadcom** (`AVGO`) | **74점** (매수 관심) | $397.98 (-1.5%) | $392.01 ~ $399.97 | $372.69 (-6.4%) | $443.50 (+11.4%) | $473.85 (+19.1%) | 중기 상승 정배열 |
+| 6 | **Palantir** (`PLTR`) | **74점** (매수 관심) | $208.53 (+0.8%) | $205.40 ~ $209.57 | $197.71 (-5.2%) | $228.01 (+9.3%) | $241.00 (+15.6%) | 중기 상승 정배열 |
+| 7 | **SCHD 배당 ETF** (`SCHD`) | **74점** (매수 관심) | $34.97 (+0.1%) | $34.45 ~ $35.14 | $33.75 (-3.5%) | $37.17 (+6.3%) | $38.64 (+10.5%) | 20일선 상회 / MACD 상승 가속 / 횡보장 약추세(ADX 17) |
+| 8 | **S&P 500 ETF** (`SPY`) | **72점** (매수 관심) | $736.27 (-0.3%) | $725.23 ~ $739.95 | $710.50 (-3.5%) | $782.66 (+6.3%) | $813.58 (+10.5%) | 20일선 상회 |
+| 9 | **Meta** (`META`) | **68점** (관찰) | $722.07 (-1.0%) | $711.24 ~ $725.68 | $688.89 (-4.6%) | $781.80 (+8.3%) | $821.62 (+13.8%) | 중기 상승 정배열 |
+| 10 | **Microsoft** (`MSFT`) | **66점** (관찰) | $461.84 (-0.4%) | $454.91 ~ $464.15 | $443.61 (-3.9%) | $494.66 (+7.1%) | $516.53 (+11.8%) | 20일선 상회 |
+| 11 | **Tesla** (`TSLA`) | **66점** (관찰) | $384.24 (-0.4%) | $378.48 ~ $386.16 | $363.66 (-5.4%) | $421.29 (+9.6%) | $445.99 (+16.1%) | 중기 상승 정배열 / 횡보장 약추세(ADX 11) |
+| 12 | **Amazon** (`AMZN`) | **64점** (관찰) | $273.99 (-0.0%) | $269.88 ~ $275.36 | $264.40 (-3.5%) | $291.25 (+6.3%) | $302.76 (+10.5%) | 중기 상승 정배열 / 횡보장 약추세(ADX 13) |
+| 13 | **Costco** (`COST`) | **63점** (관찰) | $1,056.83 (+0.4%) | $1,040.98 ~ $1,062.11 | $1,019.84 (-3.5%) | $1,123.41 (+6.3%) | $1,167.80 (+10.5%) | 중립 흐름 |
+| 14 | **Salesforce** (`CRM`) | **61점** (관찰) | $156.29 (+0.2%) | $153.95 ~ $157.07 | $150.82 (-3.5%) | $166.14 (+6.3%) | $172.70 (+10.5%) | 하락 역배열 주의 / RSI 과매도(27.0) / MACD 상승 가속 |
+| 15 | **NVIDIA** (`NVDA`) | **60점** (관찰) | $140.11 (-1.2%) | $138.01 ~ $140.81 | $130.39 (-6.9%) | $157.61 (+12.5%) | $169.28 (+20.8%) | 20일선 상회 / 윗꼬리 매물 저항(80%) |
+| 16 | **Alphabet** (`GOOGL`) | **56점** (관찰) | $285.55 (-1.6%) | $281.27 ~ $286.98 | $273.54 (-4.2%) | $307.16 (+7.6%) | $321.57 (+12.6%) | 20일선 상회 / 횡보장 약추세(ADX 14) |
+| 17 | **AMD** (`AMD`) | **56점** (관찰) | $476.95 (-1.5%) | $469.80 ~ $479.33 | $438.79 (-8.0%) | $545.63 (+14.4%) | $591.42 (+24.0%) | 20일선 상회 / 횡보장 약추세(ADX 14) |
+| 18 | **Nasdaq 100 ETF** (`QQQ`) | **56점** (관찰) | $674.72 (-0.6%) | $664.60 ~ $678.09 | $651.10 (-3.5%) | $717.23 (+6.3%) | $745.57 (+10.5%) | 20일선 상회 / 횡보장 약추세(ADX 18) |
+| 19 | **Qualcomm** (`QCOM`) | **56점** (관찰) | $163.08 (-0.8%) | $160.63 ~ $163.90 | $153.02 (-6.2%) | $181.19 (+11.1%) | $193.26 (+18.5%) | 20일선 상회 / 횡보장 약추세(ADX 10) |
+| 20 | **Netflix** (`NFLX`) | **54점** (관찰) | $63.03 (-2.4%) | $62.08 ~ $63.35 | $60.18 (-4.5%) | $68.16 (+8.1%) | $71.58 (+13.6%) | 20일선 상회 / 윗꼬리 매물 저항(96%) |
+| 21 | **Eli Lilly** (`LLY`) | **53점** (관찰) | $1,350.39 (+0.3%) | $1,330.13 ~ $1,357.14 | $1,303.13 (-3.5%) | $1,435.46 (+6.3%) | $1,492.18 (+10.5%) | 횡보장 약추세(ADX 18) |
+| 22 | **Oracle** (`ORCL`) | **44점** (주의) | $115.26 (-2.1%) | $113.53 ~ $115.84 | $106.85 (-7.3%) | $130.40 (+13.1%) | $140.49 (+21.9%) | 20일선 상회 / 윗꼬리 매물 저항(89%) / 횡보장 약추세(ADX 19) |
+| 23 | **TSMC** (`TSM`) | **33점** (주의) | $342.59 (-1.6%) | $337.45 ~ $344.30 | $324.57 (-5.3%) | $375.03 (+9.5%) | $396.66 (+15.8%) | 하락 역배열 주의 / 횡보장 약추세(ADX 17) |
+| 24 | **Micron** (`MU`) | **21점** (주의) | $712.35 (-4.5%) | $701.66 ~ $715.91 | $687.42 (-3.5%) | $757.23 (+6.3%) | $787.15 (+10.5%) | 하락 역배열 주의 / 윗꼬리 매물 저항(91%) / 횡보장 약추세(ADX 15) |
 
